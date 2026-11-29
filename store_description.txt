@@ -1,0 +1,196 @@
+SectorLens — Stock Sector Info & Watchlist Manager for TradingView
+
+SectorLens is a powerful Chrome extension built for stock traders who use TradingView. It combines two essential tools into one sleek, always-available panel: instant NSE stock sector & subsector identification, and a full-featured personal watchlist manager — all without ever leaving your chart.
+
+Whether you are a day trader, swing trader, or long-term investor tracking the Indian stock market, SectorLens gives you the context and organisation you need right on your TradingView chart page.
+
+─────────────────────────────────────────
+🔍 SECTOR & SUBSECTOR IDENTIFICATION
+─────────────────────────────────────────
+
+Every time you switch to a new stock on TradingView, SectorLens instantly tells you which sector and subsector that stock belongs to. No more switching tabs, no more searching the internet — the information appears automatically in a compact floating panel on your chart.
+
+• See the exact NSE sector (e.g. Financial Services, Technology, Energy) for any stock
+• See the precise subsector (e.g. Private Sector Bank, IT Consulting & Software, Oil & Gas)
+• Panel updates automatically whenever you switch to a new symbol
+• Works across all NSE-listed stocks
+• Clean colour-coded accents for each major sector so you can identify the category at a glance
+• Non-intrusive draggable panel — position it anywhere on your screen
+
+This feature is invaluable for:
+- Quickly understanding what a stock does when you encounter it for the first time
+- Checking whether a breakout stock belongs to a hot sector
+- Avoiding over-concentration by spotting when multiple watchlist ideas are from the same sector
+- Confirming sector rotation themes during market analysis
+
+─────────────────────────────────────────
+📋 FULL-FEATURED WATCHLIST MANAGER
+─────────────────────────────────────────
+
+SectorLens includes a complete watchlist manager built directly into TradingView — no popup, no separate tab. It slides out as a side panel without disrupting your chart view.
+
+MULTIPLE WATCHLISTS (TABS)
+Create as many watchlists as you need. Switch between them with a single click. Each watchlist is completely independent with its own sections and symbols.
+
+Examples of how traders organise their watchlists:
+- "Swing Trades" / "Long Term" / "Watchlist" / "Earnings Week"
+- "Nifty 50" / "Midcap" / "Smallcap"
+- "Breakouts" / "Retracements" / "Sector Leaders"
+
+SECTIONS WITHIN EACH WATCHLIST
+Each watchlist can have multiple named sections, so you can group stocks by theme, sector, strategy, or any criteria you choose. Add as many sections as you like. Delete sections you no longer need.
+
+SYMBOL SEARCH WITH AUTOCOMPLETE
+Start typing any NSE stock name or symbol in the search bar, and SectorLens instantly shows matching results from the complete NSE symbol database. Select any result to add it to your currently selected section. The search covers both ticker symbols (e.g. RELIANCE) and full company names (e.g. Reliance Industries).
+
+ONE-CLICK SYMBOL SWITCHING
+Click any stock in your watchlist to instantly switch the TradingView chart to that symbol. The watchlist remains open and exactly where you left it — no page reloads that reset your layout.
+
+NOTES FOR EVERY STOCK
+Attach a personal note to any stock in your watchlist. Use notes to record:
+- Your trade idea and rationale
+- Entry/exit targets
+- Key levels to watch
+- Earnings dates or events
+- Risk management rules for that position
+
+Notes are saved automatically and shown with a small indicator on the stock row so you always know which stocks have notes attached.
+
+RENAME WATCHLISTS AND SECTIONS
+Double-click any watchlist tab name or section name to rename it instantly. Press Enter to save, Escape to cancel. Names are saved immediately.
+
+DELETE STOCKS EASILY
+Remove any stock from your watchlist with a single click. A quick confirmation ensures you don't accidentally delete stocks.
+
+DRAG AND DROP REORDERING
+Rearrange stocks within a section by dragging them to the position you want. Keeping your most important stocks at the top has never been easier.
+
+KEYBOARD NAVIGATION
+Navigate your watchlist without using the mouse. Hover the watchlist panel and use:
+- Arrow Up / Arrow Down to move through your stock list
+- Enter to switch the chart to the highlighted stock
+
+Perfect for rapid scanning during pre-market prep or live market hours.
+
+─────────────────────────────────────────
+💾 IMPORT & EXPORT
+─────────────────────────────────────────
+
+Take full control of your watchlist data:
+
+EXPORT
+Export all your watchlists to a single JSON file with one click. Use this to:
+- Back up your watchlists before clearing your browser data
+- Transfer your watchlists to another device or browser profile
+- Share your watchlist setup with a colleague
+
+IMPORT
+Import a previously exported JSON file to restore or merge your watchlists. SectorLens intelligently merges the imported watchlists with your existing ones — it does not overwrite, it combines. Duplicate stocks are automatically handled.
+
+─────────────────────────────────────────
+🎨 DESIGN & THEME
+─────────────────────────────────────────
+
+SectorLens is designed to feel native to TradingView's dark interface. The panel uses a dark glassmorphism aesthetic — a frosted dark glass look with subtle transparency, smooth borders, and clean typography that blends naturally with TradingView's own UI without clashing or distracting from your charts.
+
+The panel is fully draggable — click and drag the header to position it anywhere on the screen. Your preferred position is remembered across sessions.
+
+─────────────────────────────────────────
+🔒 PRIVACY & DATA
+─────────────────────────────────────────
+
+SectorLens takes your privacy seriously:
+
+• ALL data is stored locally on your device using Chrome's built-in storage API
+• No data is ever sent to any external server
+• No analytics, no tracking, no telemetry of any kind
+• No account or login required — install and start using immediately
+• The extension only activates on TradingView pages — it has no access to any other website
+
+Your watchlists, notes, and settings belong entirely to you and never leave your device.
+
+─────────────────────────────────────────
+⚡ PERFORMANCE
+─────────────────────────────────────────
+
+SectorLens is built as a lightweight vanilla JavaScript content script with no heavy frameworks. It loads quickly, runs efficiently, and does not slow down TradingView's chart rendering or your trading experience.
+
+─────────────────────────────────────────
+🚀 HOW TO GET STARTED
+─────────────────────────────────────────
+
+1. Install SectorLens from the Chrome Web Store
+2. Open TradingView (tradingview.com) and navigate to any chart
+3. The SectorLens panel appears automatically in the corner of your screen
+4. Load any NSE stock — the sector and subsector information appears instantly
+5. Click the "Watchlist ▶" button to expand the watchlist panel
+6. Use the "+" button to create a new watchlist tab
+7. Use the "+ Add Section" button to create a section inside your watchlist
+8. Start searching for NSE stocks using the search bar
+9. Click any stock in the list to switch the chart to that symbol
+
+That's it — no setup, no configuration, no sign-up required.
+
+─────────────────────────────────────────
+👤 WHO IS SECTORLENS FOR?
+─────────────────────────────────────────
+
+SectorLens is built specifically for traders and investors who:
+
+• Trade or track NSE (National Stock Exchange of India) listed stocks
+• Use TradingView as their primary charting platform
+• Want to quickly understand which sector a stock belongs to
+• Maintain personal watchlists and stock research notes
+• Prefer having all their tools in one place without switching tabs
+• Value their privacy and do not want their data sent to third-party servers
+
+─────────────────────────────────────────
+📌 FEATURES SUMMARY
+─────────────────────────────────────────
+
+Sector & Subsector Display:
+✓ Automatic sector identification for all NSE stocks
+✓ Subsector detail for granular classification
+✓ Colour-coded sector accents
+✓ Auto-updates on every symbol change
+✓ Draggable floating panel
+
+Watchlist Manager:
+✓ Multiple watchlists (tabs)
+✓ Multiple sections per watchlist
+✓ NSE symbol search with autocomplete
+✓ One-click chart switching
+✓ Personal notes per stock
+✓ Drag and drop reordering
+✓ Keyboard navigation (↑↓ + Enter)
+✓ Rename watchlists and sections (double-click)
+✓ Delete stocks and sections
+✓ Import & Export (JSON)
+✓ Persistent storage — survives browser restarts
+
+Privacy:
+✓ 100% local data storage
+✓ No external servers
+✓ No tracking or analytics
+✓ No account required
+✓ Only activates on TradingView
+
+─────────────────────────────────────────
+
+SectorLens is actively maintained and updated. If you have a feature request, encounter a bug, or want to provide feedback, please use the support link below.
+
+─────────────────────────────────────────
+⚠️ DISCLAIMER
+─────────────────────────────────────────
+
+SectorLens is an independent, third-party browser extension and is not affiliated with, endorsed by, or associated with TradingView, the National Stock Exchange of India (NSE), or any other financial exchange, institution, or data provider.
+
+SectorLens is a personal productivity tool only. It does not provide financial advice, investment recommendations, or trading signals of any kind. The sector and subsector classifications displayed are based on a manually compiled dataset and may not always reflect the most current or official classifications.
+
+Always conduct your own research and due diligence before making any investment or trading decisions. The developer of SectorLens is not responsible for any trading losses or decisions made based on the use of this extension.
+
+Use of this extension is at your own risk.
+
+─────────────────────────────────────────
+
+Happy trading! 📈

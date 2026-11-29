@@ -1,0 +1,2085 @@
+NSE: Symbol,Subsector,Sector
+SPCENET,Advertizing/Marketing,Advertising / Marketing
+CRAYONS,Advertizing/Marketing,Advertising / Marketing
+VERTOZ,Advertizing/Marketing,Advertising / Marketing
+SIGNPOST,Advertizing/Marketing,Advertising / Marketing
+AGRITECH,Agriculture,Agriculture
+BBTC,Agriculture,Agriculture
+BSHSL,Agriculture,Agriculture
+HARRMALAYA,Agriculture,Agriculture
+KOTYARK,Agriculture,Agriculture
+KSCL,Agriculture,Agriculture
+MGEL,Agriculture,Agriculture
+NATHBIOGEN,Agriculture,Agriculture
+NIRMAN,Agriculture,Agriculture
+OSWALSEEDS,Agriculture,Agriculture
+USASEEDS,Agriculture,Agriculture
+VENKEYS,Agriculture,Agriculture
+INDOUS,Agriculture,Agriculture
+JUBLCPL,Agriculture,Agriculture
+REGAAL,Agriculture,Agriculture
+APEX,Aquaculture,Agriculture
+AVANTIFEED,Aquaculture,Agriculture
+COASTCORP,Aquaculture,Agriculture
+APCOTEXIND,Rubber Products,Agriculture
+ELGIRUBCO,Rubber Products,Agriculture
+GRPLTD,Rubber Products,Agriculture
+PIXTRANS,Rubber Products,Agriculture
+RUBFILA,Rubber Products,Agriculture
+GAEL,Solvent Extraction,Agriculture
+MANORAMA,Solvent Extraction,Agriculture
+CCL,Tea/Coffee,Agriculture
+TATACONSUM,Tea/Coffee,Agriculture
+DTIL,Tea/Coffee,Agriculture
+MCLEODRUSS,Tea/Coffee,Agriculture
+GMBREW,Alcohol,Alcohol
+RADICO,Alcohol,Alcohol
+SDBL,Alcohol,Alcohol
+SULA,Alcohol,Alcohol
+TI,Alcohol,Alcohol
+UNITDSPR,Alcohol,Alcohol
+UBL,Alcohol,Alcohol
+GLOBUSSPR,Alcohol,Alcohol
+ASALCBR,Alcohol,Alcohol
+JAGAJITIND,Alcohol,Alcohol
+ABDL,Alcohol,Alcohol
+VBL,Alcohol,Alcohol
+PICCADIL,Alcohol,Alcohol
+ATULAUTO,2 & 3 Wheelers,Auto
+HEROMOTOCO,2 & 3 Wheelers,Auto
+BAJAJ_AUTO,2 & 3 Wheelers,Auto
+EICHERMOT,2 & 3 Wheelers,Auto
+TVSMOTOR,2 & 3 Wheelers,Auto
+WARDINMOBI,2 & 3 Wheelers,Auto
+OLAELEC,2 & 3 Wheelers,Auto
+GRINDWELL,Abrasives,Auto
+CARBORUNIV,Abrasives,Auto
+WENDT,Abrasives,Auto
+MUNJALAU,Auto Ancillary,Auto
+MUNJALSHOW,Auto Ancillary,Auto
+LUMAXTECH,Auto Ancillary,Auto
+HINDCOMPOS,Auto Ancillary,Auto
+LUMAXIND,Auto Ancillary,Auto
+BANCOINDIA,Auto Ancillary,Auto
+VARROC,Auto Ancillary,Auto
+REMSONSIND,Auto Ancillary,Auto
+INDNIPPON,Auto Ancillary,Auto
+PRICOLLTD,Auto Ancillary,Auto
+SUPRAJIT,Auto Ancillary,Auto
+BOSCHLTD,Auto Ancillary,Auto
+UNOMINDA,Auto Ancillary,Auto
+JTEKTINDIA,Auto Ancillary,Auto
+SHIVAMAUTO,Auto Ancillary,Auto
+SUBROS,Auto Ancillary,Auto
+JWL,Auto Ancillary,Auto
+AUTOIND,Auto Ancillary,Auto
+FMGOETZE,Auto Ancillary,Auto
+ASAL,Auto Ancillary,Auto
+HITECHGEAR,Auto Ancillary,Auto
+ZFCVINDIA,Auto Ancillary,Auto
+JAYBARMARU,Auto Ancillary,Auto
+OMAXAUTO,Auto Ancillary,Auto
+ENDURANCE,Auto Ancillary,Auto
+MAHSCOOTER,Auto Ancillary,Auto
+MOTHERSON,Auto Ancillary,Auto
+GNA,Auto Ancillary,Auto
+AUTOAXLES,Auto Ancillary,Auto
+JAMNAAUTO,Auto Ancillary,Auto
+MINDACORP,Auto Ancillary,Auto
+SINTERCOM,Auto Ancillary,Auto
+WHEELS,Auto Ancillary,Auto
+SANSERA,Auto Ancillary,Auto
+SHIGAN,Auto Ancillary,Auto
+RAJRATAN,Auto Ancillary,Auto
+SANDHAR,Auto Ancillary,Auto
+PRECAM,Auto Ancillary,Auto
+SETCO,Auto Ancillary,Auto
+SUNDRMBRAK,Auto Ancillary,Auto
+GABRIEL,Auto Ancillary,Auto
+HBLENGINE,Batteries,Auto
+EVEREADY,Batteries,Auto
+EXIDEIND,Batteries,Auto
+NIPPOBATRY,Batteries,Auto
+ARE&M,Batteries,Auto
+GOLDSTAR,Batteries,Auto
+NELCAST,Castings/Forgings,Auto
+AIAENG,Castings/Forgings,Auto
+STEELCAS,Castings/Forgings,Auto
+ALICON,Castings/Forgings,Auto
+PTCIL,Castings/Forgings,Auto
+SGIL,Castings/Forgings,Auto
+TVSHLTD,Castings/Forgings,Auto
+BHARATFORG,Castings/Forgings,Auto
+CIEINDIA,Castings/Forgings,Auto
+HILTON,Castings/Forgings,Auto
+HAPPYFORGE,Castings/Forgings,Auto
+MMFL,Castings/Forgings,Auto
+RKFORGE,Castings/Forgings,Auto
+TIINDIA,Cycles,Auto
+SWARAJENG,Desiel Engines,Auto
+CUMMINSIND,Desiel Engines,Auto
+GREAVESCOT,Desiel Engines,Auto
+INDIGO,Aviation,Aviation
+SPICEJET,Aviation,Aviation
+JETFREIGHT,Aviation,Aviation
+ZEAL,Aviation,Aviation
+GLOBALVECT,Aviation,Aviation
+CUB,Bank - Private,Banks
+KARURVYSYA,Bank - Private,Banks
+FEDERALBNK,Bank - Private,Banks
+HDFCBANK,Bank - Private,Banks
+ICICIBANK,Bank - Private,Banks
+CSBBANK,Bank - Private,Banks
+RBLBANK,Bank - Private,Banks
+KTKBANK,Bank - Private,Banks
+DHANBANK,Bank - Private,Banks
+KOTAKBANK,Bank - Private,Banks
+YESBANK,Bank - Private,Banks
+FINOPB,Bank - Private,Banks
+IDFCFIRSTB,Bank - Private,Banks
+INDUSINDBK,Bank - Private,Banks
+BANDHANBNK,Bank - Private,Banks
+AXISBANK,Bank - Private,Banks
+DCBBANK,Bank - Private,Banks
+TMB,Bank - Private,Banks
+UTKARSHBNK,Bank - Private,Banks
+SURYODAY,Bank - Private,Banks
+JSFB,Bank - Private,Banks
+ESAFSFB,Bank - Private,Banks
+UJJIVANSFB,Bank - Private,Banks
+EQUITASBNK,Bank - Private,Banks
+AUBANK,Bank - Private,Banks
+PNB,Bank - Public,Banks
+IOB,Bank - Public,Banks
+UNIONBANK,Bank - Public,Banks
+SBIN,Bank - Public,Banks
+CANBK,Bank - Public,Banks
+BANKBARODA,Bank - Public,Banks
+UCOBANK,Bank - Public,Banks
+BANKINDIA,Bank - Public,Banks
+MAHABANK,Bank - Public,Banks
+SOUTHBANK,Bank - Public,Banks
+CENTRALBK,Bank - Public,Banks
+J&KBANK,Bank - Public,Banks
+IDBI,Bank - Public,Banks
+PSB,Bank - Public,Banks
+INDIANB,Bank - Public,Banks
+GOACARBON,Carbon Black,Capital Goods
+HIGREEN,Carbon Black,Capital Goods
+PCBL,Carbon Black,Capital Goods
+DYNAMATECH,Compressors/Pumps,Capital Goods
+ELGIEQUIP,Compressors/Pumps,Capital Goods
+INGERRAND,Compressors/Pumps,Capital Goods
+KIRLPNU,Compressors/Pumps,Capital Goods
+LATTEYS,Compressors/Pumps,Capital Goods
+ROTO,Compressors/Pumps,Capital Goods
+SHAKTIPUMP,Compressors/Pumps,Capital Goods
+KSB,Compressors/Pumps,Capital Goods
+OSWALPUMPS,Compressors/Pumps,Capital Goods
+AARTECH,Electric Equip,Capital Goods
+ABB,Electric Equip,Capital Goods
+APARINDS,Electric Equip,Capital Goods
+BBL,Electric Equip,Capital Goods
+CYIENTDLM,Electric Equip,Capital Goods
+FOCUS,Electric Equip,Capital Goods
+HAVELLS,Electric Equip,Capital Goods
+HIRECT,Electric Equip,Capital Goods
+HONDAPOWER,Electric Equip,Capital Goods
+INDOTECH,Electric Equip,Capital Goods
+KECL,Electric Equip,Capital Goods
+MICEL,Electric Equip,Capital Goods
+MODISONLTD,Electric Equip,Capital Goods
+SALZERELEC,Electric Equip,Capital Goods
+SERVOTECH,Electric Equip,Capital Goods
+SIEMENS,Electric Equip,Capital Goods
+SOLEX,Electric Equip,Capital Goods
+SPECTRUM,Electric Equip,Capital Goods
+SUZLON,Electric Equip,Capital Goods
+TDPOWERSYS,Electric Equip,Capital Goods
+VETO,Electric Equip,Capital Goods
+VGUARD,Electric Equip,Capital Goods
+WSI,Electric Equip,Capital Goods
+EXICOM,Electric Equip,Capital Goods
+GVT&D,Electric Equip,Capital Goods
+TRANSRAILL,Electric Equip,Capital Goods
+PROSTARM,Electric Equip,Capital Goods
+DIACABS,Electric Equip,Capital Goods
+ENRIN,Electric Equip,Capital Goods
+MEIL,Electric Equip,Capital Goods
+ATLANTAELE,Electric Equip,Capital Goods
+KSHINTL,Electric Equip,Capital Goods
+VIDYAWIRES,Electric Equip,Capital Goods
+DENORA,Electrodes & Welding Equip,Capital Goods
+ESABINDIA,Electrodes & Welding Equip,Capital Goods
+GRAPHITE,Electrodes & Welding Equip,Capital Goods
+HEG,Electrodes & Welding Equip,Capital Goods
+DIFFNKG,Electrodes & Welding Equip,Capital Goods
+AARON,Eng,Capital Goods
+AHLADA,Eng,Capital Goods
+ALPHAGEO,Eng,Capital Goods
+ANLON,Eng,Capital Goods
+BEWLTD,Eng,Capital Goods
+DIL,Eng,Capital Goods
+DIVGIITTS,Eng,Capital Goods
+ENGINERSIN,Eng,Capital Goods
+LOKESHMACH,Eng,Capital Goods
+MOLDTECH,Eng,Capital Goods
+PRITIKAUTO,Eng,Capital Goods
+THEJO,Eng,Capital Goods
+PITTIENG,Eng,Capital Goods
+SOUTHWEST,Eng,Capital Goods
+AFFORDABLE,Eng,Capital Goods
+ANUP,Eng - Ind Equip,Capital Goods
+ATAM,Eng - Ind Equip,Capital Goods
+BHEL,Eng - Ind Equip,Capital Goods
+COCKERILL,Eng - Ind Equip,Capital Goods
+CRAFTSMAN,Eng - Ind Equip,Capital Goods
+ELIN,Eng - Ind Equip,Capital Goods
+EMKAYTOOLS,Eng - Ind Equip,Capital Goods
+GLOBALPET,Eng - Ind Equip,Capital Goods
+GMMPFAUDLR,Eng - Ind Equip,Capital Goods
+GUJAPOLLO,Eng - Ind Equip,Capital Goods
+HARSHA,Eng - Ind Equip,Capital Goods
+HLEGLAS,Eng - Ind Equip,Capital Goods
+INTLCONV,Eng - Ind Equip,Capital Goods
+IONEXCHANG,Eng - Ind Equip,Capital Goods
+KABRAEXTRU,Eng - Ind Equip,Capital Goods
+KIRLOSBROS,Eng - Ind Equip,Capital Goods
+KIRLOSENG,Eng - Ind Equip,Capital Goods
+KIRLOSIND,Eng - Ind Equip,Capital Goods
+MACPOWER,Eng - Ind Equip,Capital Goods
+MAHEPC,Eng - Ind Equip,Capital Goods
+MALLCOM,Eng - Ind Equip,Capital Goods
+MANUGRAPH,Eng - Ind Equip,Capital Goods
+MARINE,Eng - Ind Equip,Capital Goods
+MARSHALL,Eng - Ind Equip,Capital Goods
+MAZDA,Eng - Ind Equip,Capital Goods
+NESCO,Eng - Ind Equip,Capital Goods
+NITIRAJ,Eng - Ind Equip,Capital Goods
+PAVNAIND,Eng - Ind Equip,Capital Goods
+SALASAR,Eng - Ind Equip,Capital Goods
+SANGHVIMOV,Eng - Ind Equip,Capital Goods
+SKIPPER,Eng - Ind Equip,Capital Goods
+TEGA,Eng - Ind Equip,Capital Goods
+THERMAX,Eng - Ind Equip,Capital Goods
+TIL,Eng - Ind Equip,Capital Goods
+TRF,Eng - Ind Equip,Capital Goods
+TRITURBINE,Eng - Ind Equip,Capital Goods
+UNIDT,Eng - Ind Equip,Capital Goods
+UNIPARTS,Eng - Ind Equip,Capital Goods
+WINDMACHIN,Eng - Ind Equip,Capital Goods
+YUKEN,Eng - Ind Equip,Capital Goods
+RHIM,Refractories,Capital Goods
+VESUVIUS,Refractories,Capital Goods
+ORIENTCER,Refractories,Capital Goods
+IFGLEXPOR,Refractories,Capital Goods
+SHILCTECH,Power - Transformers,Capital Goods
+TARIL,Power - Transformers,Capital Goods
+VOLTAMP,Power - Transformers,Capital Goods
+CGPOWER,Power - Transformers,Capital Goods
+SCHNEIDER,Power - Transformers,Capital Goods
+POWERINDIA,Power - Transformers,Capital Goods
+GENUSPOWER,Power - Transformers,Capital Goods
+HPL,Power - Transformers,Capital Goods
+ALFATRAN,Power - Transformers,Capital Goods
+TARAPUR,Power - Transformers,Capital Goods
+STARDELTA,Power - Transformers,Capital Goods
+INDOTECH,Power - Transformers,Capital Goods
+SUPREMEPWR,Power - Transformers,Capital Goods
+QPOWER,Power - Transformers,Capital Goods
+VOLTAS,AIR CONDITIONERS,Consumer Durables
+BLUESTARCO,AIR CONDITIONERS,Consumer Durables
+AMBER,AIR CONDITIONERS,Consumer Durables
+KRN,AIR CONDITIONERS,Consumer Durables
+EPACK,AIR CONDITIONERS,Consumer Durables
+STOVEKRAFT,Domestic Appliances,Consumer Durables
+BOROLTD,Domestic Appliances,Consumer Durables
+HINDWAREAP,Domestic Appliances,Consumer Durables
+CROMPTON,Domestic Appliances,Consumer Durables
+WHIRLPOOL,Domestic Appliances,Consumer Durables
+BAJAJELEC,Domestic Appliances,Consumer Durables
+TTKPRESTIG,Domestic Appliances,Consumer Durables
+SYMPHONY,Domestic Appliances,Consumer Durables
+ORIENTELEC,Domestic Appliances,Consumer Durables
+IFBIND,Domestic Appliances,Consumer Durables
+PGEL,Domestic Appliances,Consumer Durables
+BUTTERFLY,Domestic Appliances,Consumer Durables
+GREENCHEF,Domestic Appliances,Consumer Durables
+SONAMLTD,Domestic Appliances,Consumer Durables
+EUREKAFORB,Domestic Appliances,Consumer Durables
+LGEINDIA,Domestic Appliances,Consumer Durables
+MIRCELECTR,Electronics,Consumer Durables
+HONAUT,Electronics,Consumer Durables
+DIXON,Electronics,Consumer Durables
+WEL,Electronics,Consumer Durables
+EMIL,Electronics,Consumer Durables
+TEJASNET,IT Hardware,Consumer Durables
+HCL_INSYS,IT Hardware,Consumer Durables
+NETWEB,IT Hardware,Consumer Durables
+NELCO,IT Hardware,Consumer Durables
+CONTROLPR,IT Hardware,Consumer Durables
+TVSELECT,IT Hardware,Consumer Durables
+SILVERTUC,IT Hardware,Consumer Durables
+E2E,IT Hardware,Consumer Durables
+DCI,IT Hardware,Consumer Durables
+COMPINFO,IT Hardware,Consumer Durables
+IVALUE,IT Hardware,Consumer Durables
+KDDL,Watches & Accessories,Consumer Durables
+TIMEX,Watches & Accessories,Consumer Durables
+FOCE,Watches & Accessories,Consumer Durables
+KRONOX,Chemicals,Chemicals
+CHEMBOND,Chemicals,Chemicals
+IVP,Chemicals,Chemicals
+KANORICHEM,Chemicals,Chemicals
+PAR,Chemicals,Chemicals
+FAIRCHEMOR,Chemicals,Chemicals
+INDOBORAX,Chemicals,Chemicals
+OAL,Chemicals,Chemicals
+STYRENIX,Chemicals,Chemicals
+FOSECOIND,Chemicals,Chemicals
+CHEMCON,Chemicals,Chemicals
+GUJALKALI,Chemicals,Chemicals
+DMCC,Chemicals,Chemicals
+IGPL,Chemicals,Chemicals
+PRIVISCL,Chemicals,Chemicals
+LXCHEM,Chemicals,Chemicals
+JAYAGROGN,Chemicals,Chemicals
+SRHHYPOLTD,Chemicals,Chemicals
+AGARIND,Chemicals,Chemicals
+EPIGRAL,Chemicals,Chemicals
+CHEMPLASTS,Chemicals,Chemicals
+VISHNU,Chemicals,Chemicals
+HSCL,Chemicals,Chemicals
+ANDHRSUGAR,Chemicals,Chemicals
+JUBLINGREA,Chemicals,Chemicals
+BEPL,Chemicals,Chemicals
+SHK,Chemicals,Chemicals
+ZUARIIND,Chemicals,Chemicals
+ARVEE,Chemicals,Chemicals
+GANESHBE,Chemicals,Chemicals
+ALKALI,Chemicals,Chemicals
+GOCLCORP,Chemicals,Chemicals
+TIRUMALCHM,Chemicals,Chemicals
+VALIANTORG,Chemicals,Chemicals
+AETHER,Chemicals,Chemicals
+DICIND,Chemicals,Chemicals
+GODREJIND,Chemicals,Chemicals
+HINDCON,Chemicals,Chemicals
+SPLPETRO,Chemicals,Chemicals
+TATACHEM,Chemicals,Chemicals
+KIRIINDUS,Dyes & Pigments,Chemicals
+VIDHIING,Dyes & Pigments,Chemicals
+PODDARMENT,Dyes & Pigments,Chemicals
+DYNPRO,Dyes & Pigments,Chemicals
+BHAGERIA,Dyes & Pigments,Chemicals
+BODALCHEM,Dyes & Pigments,Chemicals
+SHREEPUSHK,Dyes & Pigments,Chemicals
+SUDARSCHEM,Dyes & Pigments,Chemicals
+FACT,Fertilizers,Chemicals
+GSFC,Fertilizers,Chemicals
+MADRASFERT,Fertilizers,Chemicals
+RCF,Fertilizers,Chemicals
+NFL,Fertilizers,Chemicals
+KHAICHEM,Fertilizers,Chemicals
+PARADEEP,Fertilizers,Chemicals
+ARIES,Fertilizers,Chemicals
+ZUARI,Fertilizers,Chemicals
+DEEPAKFERT,Fertilizers,Chemicals
+GNFC,Fertilizers,Chemicals
+CHAMBLFERT,Fertilizers,Chemicals
+SPIC,Fertilizers,Chemicals
+RAMAPHO,Fertilizers,Chemicals
+COROMANDEL,Fertilizers,Chemicals
+NOVAAGRI,Fertilizers,Chemicals
+KRISHANA,Fertilizers,Chemicals
+MBAPL,Fertilizers,Chemicals
+DUCOL,Paints,Chemicals
+BERGEPAINT,Paints,Chemicals
+KANSAINER,Paints,Chemicals
+AKZOINDIA,Paints,Chemicals
+ASIANPAINT,Paints,Chemicals
+INDIGOPNTS,Paints,Chemicals
+SHALPAINTS,Paints,Chemicals
+SIRCA,Paints,Chemicals
+EXCELINDUS,Pesticides & Agrochems,Chemicals
+SUMICHEM,Pesticides & Agrochems,Chemicals
+RALLIS,Pesticides & Agrochems,Chemicals
+INSECTICID,Pesticides & Agrochems,Chemicals
+DHARMAJ,Pesticides & Agrochems,Chemicals
+BHARATRAS,Pesticides & Agrochems,Chemicals
+BHAGCHEM,Pesticides & Agrochems,Chemicals
+PUNJABCHEM,Pesticides & Agrochems,Chemicals
+ASAHI SONGWON,Pesticides & Agrochems,Chemicals
+IPL,Pesticides & Agrochems,Chemicals
+UPL,Pesticides & Agrochems,Chemicals
+PIIND,Pesticides & Agrochems,Chemicals
+NACLIND,Pesticides & Agrochems,Chemicals
+SHARDACROP,Pesticides & Agrochems,Chemicals
+HERANBA,Pesticides & Agrochems,Chemicals
+BAYERCROP,Pesticides & Agrochems,Chemicals
+ASTEC,Pesticides & Agrochems,Chemicals
+BASF,Pesticides & Agrochems,Chemicals
+SHIVALIK,Pesticides & Agrochems,Chemicals
+DHANUKA,Pesticides & Agrochems,Chemicals
+MOL,Pesticides & Agrochems,Chemicals
+BESTAGRO,Pesticides & Agrochems,Chemicals
+IGCL,Pesticides & Agrochems,Chemicals
+ADVANCE,Pesticides & Agrochems,Chemicals
+SAGCEM,Cement & CM,Construction Materials
+PRSMJOHNSN,Cement & CM,Construction Materials
+STARCEMENT,Cement & CM,Construction Materials
+DALBHARAT,Cement & CM,Construction Materials
+JKCEMENT,Cement & CM,Construction Materials
+JKLAKSHMI,Cement & CM,Construction Materials
+HEIDELBERG,Cement & CM,Construction Materials
+APCL,Cement & CM,Construction Materials
+KAKATCEM,Cement & CM,Construction Materials
+KCP,Cement & CM,Construction Materials
+BIRLACORPN,Cement & CM,Construction Materials
+SAHYADRI,Cement & CM,Construction Materials
+VISAKAIND,Cement & CM,Construction Materials
+KESORAMIND,Cement & CM,Construction Materials
+MANGLMCEM,Cement & CM,Construction Materials
+NUVOCO,Cement & CM,Construction Materials
+SAURASHCEM,Cement & CM,Construction Materials
+SANGHIIND,Cement & CM,Construction Materials
+ULTRACEMCO,Cement & CM,Construction Materials
+ACL,Cement & CM,Construction Materials
+NCLIND,Cement & CM,Construction Materials
+DECCANCE,Cement & CM,Construction Materials
+AMBUJACEM,Cement & CM,Construction Materials
+GRASIM,Cement & CM,Construction Materials
+RAMCOIND,Cement & CM,Construction Materials
+ORIENTCEM,Cement & CM,Construction Materials
+SHREECEM,Cement & CM,Construction Materials
+ACC,Cement & CM,Construction Materials
+RAMCOCEM,Cement & CM,Construction Materials
+INDIACEM,Cement & CM,Construction Materials
+EVERESTIND,Cement & CM,Construction Materials
+SHREDIGCEM,Cement & CM,Construction Materials
+JPASSOCIAT,Cement & CM,Construction Materials
+BIRLANU,Cement & CM,Construction Materials
+JSWCEMENT,Cement & CM,Construction Materials
+POKARNA,Cera/Granite/Marble/Sanitary,Construction Materials
+MURUDCERA,Cera/Granite/Marble/Sanitary,Construction Materials
+GSLSU,Cera/Granite/Marble/Sanitary,Construction Materials
+ASIANTILES,Cera/Granite/Marble/Sanitary,Construction Materials
+KAJARIACER,Cera/Granite/Marble/Sanitary,Construction Materials
+ORIENTBELL,Cera/Granite/Marble/Sanitary,Construction Materials
+CERA,Cera/Granite/Marble/Sanitary,Construction Materials
+SOMANYCERA,Cera/Granite/Marble/Sanitary,Construction Materials
+EXXARO,Cera/Granite/Marble/Sanitary,Construction Materials
+NITCO,Cera/Granite/Marble/Sanitary,Construction Materials
+MIDWESTLTD,Cera/Granite/Marble/Sanitary,Construction Materials
+BANARBEADS,Glass,Construction Materials
+LAOPALA,Glass,Construction Materials
+SEJALLTD,Glass,Construction Materials
+ASAHIINDIA,Glass,Construction Materials
+STYLAMIND,Laminates/Decoratives,Construction Materials
+GREENLAM,Laminates/Decoratives,Construction Materials
+AIROLAM,Laminates/Decoratives,Construction Materials
+RUSHIL,Laminates/Decoratives,Construction Materials
+EUROPRATIK,Laminates/Decoratives,Construction Materials
+GREENPLY,Wood,Construction Materials
+ADL,Wood,Construction Materials
+ARCHIDPLY,Wood,Construction Materials
+GREENPANEL,Wood,Construction Materials
+CENTURYPLY,Wood,Construction Materials
+ONGC,Oil Exploration,Crude Oil
+OIL,Oil Exploration,Crude Oil
+HINDOILEXP,Oil Exploration,Crude Oil
+JINDRILL,Oil Exploration,Crude Oil
+ASIANENE,Oil Exploration,Crude Oil
+ABAN,Oil Exploration,Crude Oil
+DEEPINDS,Oil Exploration,Crude Oil
+RAIN,Petrochem,Crude Oil
+TNPETRO,Petrochem,Crude Oil
+KOTHARIPET,Petrochem,Crude Oil
+VIKASLIFE,Petrochem,Crude Oil
+ORICONENT,Petrochem,Crude Oil
+RELIANCE,Refineries,Crude Oil
+IOC,Refineries,Crude Oil
+BPCL,Refineries,Crude Oil
+HINDPETRO,Refineries,Crude Oil
+MRPL,Refineries,Crude Oil
+CHENNPETRO,Refineries,Crude Oil
+DYNAMATECH,Defence,Defence
+PTCIL,Defence,Defence
+AVANTEL,Defence,Defence
+ASTRAMICRO,Defence,Defence
+PARAS,Defence,Defence
+DRONE,Defence,Defence
+MTARTECH,Defence,Defence
+SOLARINDS,Defence,Defence
+BEL,Defence,Defence
+KRISHNADEF,Defence,Defence
+APOLLO,Defence,Defence
+BEML,Defence,Defence
+HAL,Defence,Defence
+UNIMECH,Defence,Defence
+IDEAFORGE,Defence,Defence
+BDL,Defence,Defence
+PREMEXPLN,Defence,Defence
+DATAPATTNS,Defence,Defence
+ZENTEC,Defence,Defence
+ROSSELLIND,Defence,Defence
+DCXINDIA,Defence,Defence
+ROSSTECH,Defence,Defence
+NIBE,Defence,Defence
+JAYKAY,Defence,Defence
+RADHIKAJWE,Diamond & Jwellery,Diamond & Jwellery
+GOLDIAM,Diamond & Jwellery,Diamond & Jwellery
+MOTISONS,Diamond & Jwellery,Diamond & Jwellery
+MVGJL,Diamond & Jwellery,Diamond & Jwellery
+PNGJL,Diamond & Jwellery,Diamond & Jwellery
+TBZ,Diamond & Jwellery,Diamond & Jwellery
+RBZJEWEL,Diamond & Jwellery,Diamond & Jwellery
+SENCO,Diamond & Jwellery,Diamond & Jwellery
+RGL,Diamond & Jwellery,Diamond & Jwellery
+PCJEWELLER,Diamond & Jwellery,Diamond & Jwellery
+KALYANKJIL,Diamond & Jwellery,Diamond & Jwellery
+SKYGOLD,Diamond & Jwellery,Diamond & Jwellery
+THANGAMAYL,Diamond & Jwellery,Diamond & Jwellery
+TITAN,Diamond & Jwellery,Diamond & Jwellery
+RAJESHEXPO,Diamond & Jwellery,Diamond & Jwellery
+DPABHUSHAN,Diamond & Jwellery,Diamond & Jwellery
+SHANTIGOLD,Diamond & Jwellery,Diamond & Jwellery
+BLUESTONE,Diamond & Jwellery,Diamond & Jwellery
+SHRINGARMS,Diamond & Jwellery,Diamond & Jwellery
+LGHL,Diamond & Jwellery,Diamond & Jwellery
+3MINDIA,Diversified,Diversified
+DCMSHRIRAM,Diversified,Diversified
+BALMLAWRIE,Diversified,Diversified
+GILLANDERS,Diversified,Diversified
+VERANDA,Educational Institutions,Education
+CLEDUCATE,Educational Institutions,Education
+GLOBAL,Educational Institutions,Education
+CPCAP,Educational Institutions,Education
+CRIZAC,Educational Institutions,Education
+CPEDU,Educational Institutions,Education
+JARO,Educational Institutions,Education
+APOLLO,Electronic Components,Electricals
+DCXINDIA,Electronic Components,Electricals
+SYRMA,Electronic Components,Electricals
+KAYNES,Electronic Components,Electricals
+ICEMAKE,Electronic Components,Electricals
+WEBELSOLAR,Electronic Components,Electricals
+CENTUM,Electronic Components,Electricals
+IKIO,Electronic Components,Electricals
+BPL,Electronic Components,Electricals
+AVALON,Electronic Components,Electricals
+SURANASOL,Electronic Components,Electricals
+SAATVIKGL,Electronic Components,Electricals
+STYL,Electronic Components,Electricals
+UTLSOLAR,Electronic Components,Electricals
+AMC,Amc,Finance
+HDFCAMC,Amc,Finance
+ABSLAMC,Amc,Finance
+NAM_INDIA,Amc,Finance
+UTIAMC,Amc,Finance
+CRAMC,Amc,Finance
+PNBHOUSING,Housing,Finance
+HUDCO,Housing,Finance
+REPCOHOME,Housing,Finance
+AAVAS,Housing,Finance
+APTUS,Housing,Finance
+INDIASHLTR,Housing,Finance
+CANFINHOME,Housing,Finance
+GICHSGFIN,Housing,Finance
+HOMEFIRST,Housing,Finance
+BAJAJHFL,Housing,Finance
+AADHARHFC,Housing,Finance
+SAMMAANCAP,Housing,Finance
+LICHSGFIN,Housing,Finance
+RHFL,Housing,Finance
+STARHEALTH,Insurance,Finance
+ICICIPRULI,Insurance,Finance
+GICRE,Insurance,Finance
+NIACL,Insurance,Finance
+HDFCLIFE,Insurance,Finance
+ICICIGI,Insurance,Finance
+LICI,Insurance,Finance
+NIVABUPA,Insurance,Finance
+MEDIASSIST,Insurance,Finance
+SBILIFE,Insurance,Finance
+GODIGIT,Insurance,Finance
+GFLLIMITED,Investment,Finance
+PILANIINVS,Investment,Finance
+GANGESSECU,Investment,Finance
+JSWHL,Investment,Finance
+BFINVEST,Investment,Finance
+NSIL,Investment,Finance
+JPOLYINVST,Investment,Finance
+WELINV,Investment,Finance
+KICL,Investment,Finance
+STEL,Investment,Finance
+DHUNINV,Investment,Finance
+NDGL,Investment,Finance
+AIIL,Investment,Finance
+JINDALPHOT,Investment,Finance
+RADIANTCMS,Investment,Finance
+AVONMORE,Investment,Finance
+RANEHOLDIN,Investment,Finance
+CHOLAHLDNG,Investment,Finance
+VLSFINANCE,Investment,Finance
+MAXIND,Investment,Finance
+RELIGARE,Investment,Finance
+CGCL,Investment,Finance
+CENTRUM,Investment,Finance
+OSWALGREEN,Investment,Finance
+GKWLIMITED,Investment,Finance
+IIFL,Investment,Finance
+BAJAJFINSV,Investment,Finance
+WEALTH,Investment,Finance
+PALASHSECU,Investment,Finance
+IVC,Investment,Finance
+LTF,Investment,Finance
+MUFIN,Investment,Finance
+JMFINANCIL,Investment,Finance
+DAMCAPITAL,Investment,Finance
+INDOTHAI,Investment,Finance
+KEYFINSERV,Investment,Finance
+GCSL,Investment,Finance
+MUTHOOTCAP,NBFC,Finance
+BAIDFIN,NBFC,Finance
+PAISALO,NBFC,Finance
+TATAINVEST,NBFC,Finance
+UGROCAP,NBFC,Finance
+SPANDANA,NBFC,Finance
+ARMANFIN,NBFC,Finance
+CREDITACC,NBFC,Finance
+FUSION,NBFC,Finance
+POONAWALLA,NBFC,Finance
+EDELWEISS,NBFC,Finance
+PFS,NBFC,Finance
+CSLFINANCE,NBFC,Finance
+CREST,NBFC,Finance
+ABCAPITAL,NBFC,Finance
+BAJAJHLDNG,NBFC,Finance
+BAJAJFINANCE,NBFC,Finance
+CAPTRUST,NBFC,Finance
+CHOLAFIN,NBFC,Finance
+CONSOFINVT,NBFC,Finance
+CORALFINAC,NBFC,Finance
+FIVESTAR,NBFC,Finance
+IITL,NBFC,Finance
+INDOSTAR,NBFC,Finance
+LTF,NBFC,Finance
+MANAPPURAM,NBFC,Finance
+MOTOGENFIN,NBFC,Finance
+MUTHOOTFIN,NBFC,Finance
+M&MFIN,NBFC,Finance
+NAHARCAP,NBFC,Finance
+NBIFIN,NBFC,Finance
+PNBGILTS,NBFC,Finance
+SASTASUNDR,NBFC,Finance
+SBICARD,NBFC,Finance
+SHRIRAMFIN,NBFC,Finance
+SILINV,NBFC,Finance
+SINDHUTRAD,NBFC,Finance
+STARTECK,NBFC,Finance
+SUMMITSEC,NBFC,Finance
+SUNDARMFIN,NBFC,Finance
+ANANDRATHI,Others,Finance
+AEROENTER,Others,Finance
+DELPHIFX,Others,Finance
+KFINTECH,Others,Finance
+PRUDENT,Others,Finance
+360ONE,Others,Finance
+MFSL,Others,Finance
+SBFC,Others,Finance
+NSDL,Others,Finance
+DOLATALGO,Stock Broking,Finance
+MOTILALOFS,Stock Broking,Finance
+IIFLCAPS,Stock Broking,Finance
+BIRLAMONEY,Stock Broking,Finance
+EMKAY,Stock Broking,Finance
+INDBANK,Stock Broking,Finance
+ARIHANTCAP,Stock Broking,Finance
+MONARCH,Stock Broking,Finance
+TRU,Stock Broking,Finance
+PRIMESECU,Stock Broking,Finance
+ALANKIT,Stock Broking,Finance
+GEOJITFSL,Stock Broking,Finance
+ALMONDZ,Stock Broking,Finance
+ANGELONE,Stock Broking,Finance
+SMCGLOBAL,Stock Broking,Finance
+5PAISA,Stock Broking,Finance
+SHAREINDIA,Stock Broking,Finance
+MCX,Stock Broking,Finance
+INVENTURE,Stock Broking,Finance
+CHOICEIN,Stock Broking,Finance
+CDSL,Stock Broking,Finance
+BSE,Stock Broking,Finance
+NUVAMA,Stock Broking,Finance
+JIOFIN,Stock Broking,Finance
+STEELCITY,Stock Broking,Finance
+IIFLCAPS,Stock Broking,Finance
+ARSSBL,Stock Broking,Finance
+IRFC,Term Lending,Finance
+SATIN,Term Lending,Finance
+TFCILTD,Term Lending,Finance
+IFCI,Term Lending,Finance
+MASFIN,Term Lending,Finance
+PFC,Term Lending,Finance
+RECLTD,Term Lending,Finance
+IREDA,Term Lending,Finance
+KOHINOOR,Consumer Food,FMCG
+BECTORFOOD,Consumer Food,FMCG
+ADFFOODS,Consumer Food,FMCG
+DANGEE,Consumer Food,FMCG
+KRISHIVAL,Consumer Food,FMCG
+FOODSIN,Consumer Food,FMCG
+HNDFDS,Consumer Food,FMCG
+GODREJAGRO,Consumer Food,FMCG
+VADILALIND,Consumer Food,FMCG
+CLSEL,Consumer Food,FMCG
+BIKAJI,Consumer Food,FMCG
+GULPOLY,Consumer Food,FMCG
+HERITGFOOD,Consumer Food,FMCG
+JUBLFOOD,Consumer Food,FMCG
+SAPPHIRE,Consumer Food,FMCG
+LTFOODS,Consumer Food,FMCG
+DEVYANI,Consumer Food,FMCG
+DODLA,Consumer Food,FMCG
+DIAMONDYD,Consumer Food,FMCG
+EIFFL,Consumer Food,FMCG
+BRITANNIA,Consumer Food,FMCG
+PROV,Consumer Food,FMCG
+HMAAGRO,Consumer Food,FMCG
+GOPAL,Consumer Food,FMCG
+SKMEGGPROD,Consumer Food,FMCG
+GRMOVER,Consumer Food,FMCG
+HATSUN,Consumer Food,FMCG
+ANNAPURNA,Consumer Food,FMCG
+NESTLEIND,Consumer Food,FMCG
+SUKHJITS,Consumer Food,FMCG
+MARICO,Consumer Food,FMCG
+SCPL,Consumer Food,FMCG
+MISHTANN,Consumer Food,FMCG
+MUKKA,Consumer Food,FMCG
+IFBAGRO,Consumer Food,FMCG
+TASTYBITE,Consumer Food,FMCG
+AVTNPL,Consumer Food,FMCG
+ZYDUSWELL,Consumer Food,FMCG
+PARAGMILK,Consumer Food,FMCG
+KRBL,Consumer Food,FMCG
+GAEL,Edible Oil,FMCG
+BCLIND,Edible Oil,FMCG
+PATANJALI,Edible Oil,FMCG
+KRITINUT,Edible Oil,FMCG
+AWL,Edible Oil,FMCG
+GOKULAGRO,Edible Oil,FMCG
+MKPL,Edible Oil,FMCG
+GOKUL,Edible Oil,FMCG
+JYOTHYLAB,Household & Personal Products,FMCG
+CARYSIL,Household & Personal Products,FMCG
+SAFARI,Household & Personal Products,FMCG
+EMAMILTD,Household & Personal Products,FMCG
+GILLETTE,Household & Personal Products,FMCG
+SFL,Household & Personal Products,FMCG
+CUPID,Household & Personal Products,FMCG
+GALAXYSURF,Household & Personal Products,FMCG
+AARTISURF,Household & Personal Products,FMCG
+COLPAL,Household & Personal Products,FMCG
+VIPIND,Household & Personal Products,FMCG
+DABUR,Household & Personal Products,FMCG
+HINDUNILVR,Household & Personal Products,FMCG
+PGHH,Household & Personal Products,FMCG
+GODREJCP,Household & Personal Products,FMCG
+BAJAJCON,Household & Personal Products,FMCG
+CELLO,Household & Personal Products,FMCG
+STANLEY,Household & Personal Products,FMCG
+AKI,Leather,FMCG
+TCPLPACK,Packaging,FMCG
+AGI,Packaging,FMCG
+PYRAMID,Packaging,FMCG
+BOROSCI,Packaging,FMCG
+GODFRYPHLP,Tobacco,FMCG
+ITC,Tobacco,FMCG
+VSTIND,Tobacco,FMCG
+ATGL,Gas Transmission,Gases & Fuels
+GUJGASLTD,Gas Transmission,Gases & Fuels
+GSPL,Gas Transmission,Gases & Fuels
+MGL,Gas Transmission,Gases & Fuels
+IGL,Gas Transmission,Gases & Fuels
+CONFIPET,Industrials Gases & fuels,Gases & Fuels
+GAIL,Industrials Gases & fuels,Gases & Fuels
+IRMENERGY,Industrials Gases & fuels,Gases & Fuels
+LINDEINDIA,Industrials Gases & fuels,Gases & Fuels
+PETRONET,Industrials Gases & fuels,Gases & Fuels
+REFEX,Industrials Gases & fuels,Gases & Fuels
+STALLION,Industrials Gases & fuels,Gases & Fuels
+ELLEN,Industrials Gases & fuels,Gases & Fuels
+BHARATCOAL,Industrials Gases & fuels,Gases & Fuels
+CONCORDBIO,Drugs,Pharma & Healthcare
+VENUSREM,Drugs,Pharma & Healthcare
+MEDICO,Drugs,Pharma & Healthcare
+DCAL,Drugs,Pharma & Healthcare
+VIYASH,Drugs,Pharma & Healthcare
+VAISHALI,Drugs,Pharma & Healthcare
+WOCKPHARMA,Drugs,Pharma & Healthcare
+MARKSANS,Drugs,Pharma & Healthcare
+ASTRAZEN,Drugs,Pharma & Healthcare
+MANKIND,Drugs,Pharma & Healthcare
+SOLARA,Drugs,Pharma & Healthcare
+SANOFI,Drugs,Pharma & Healthcare
+PPLPHARMA,Drugs,Pharma & Healthcare
+BLISSGVS,Drugs,Pharma & Healthcare
+SHILPAMED,Drugs,Pharma & Healthcare
+HALEOSLABS,Drugs,Pharma & Healthcare
+SUVEN,Drugs,Pharma & Healthcare
+ZOTA,Drugs,Pharma & Healthcare
+JAGSNPHARM,Drugs,Pharma & Healthcare
+APLLTD,Drugs,Pharma & Healthcare
+SUPRIYA,Drugs,Pharma & Healthcare
+JBCHEPHARM,Drugs,Pharma & Healthcare
+AUROPHARMA,Drugs,Pharma & Healthcare
+GLAND,Drugs,Pharma & Healthcare
+NATCOPHARM,Drugs,Pharma & Healthcare
+SPARC,Drugs,Pharma & Healthcare
+VALIANTLAB,Drugs,Pharma & Healthcare
+INDSWFTLAB,Drugs,Pharma & Healthcare
+SYNGENE,Drugs,Pharma & Healthcare
+JUBLPHARMA,Drugs,Pharma & Healthcare
+AMRUTANJAN,Drugs,Pharma & Healthcare
+FDC,Drugs,Pharma & Healthcare
+INDO CO,Drugs,Pharma & Healthcare
+TTKHLTCARE,Drugs,Pharma & Healthcare
+CAPLIPOINT,Drugs,Pharma & Healthcare
+GLENMARK,Drugs,Pharma & Healthcare
+THEMISMED,Drugs,Pharma & Healthcare
+SUNPHARMA,Drugs,Pharma & Healthcare
+IPCALAB,Drugs,Pharma & Healthcare
+STAR,Drugs,Pharma & Healthcare
+SHALBY,Hospitals,Pharma & Healthcare
+INDRAMEDCO,Hospitals,Pharma & Healthcare
+NH,Hospitals,Pharma & Healthcare
+KRSNAA,Hospitals,Pharma & Healthcare
+LALPATHLAB,Hospitals,Pharma & Healthcare
+ARTEMISMED,Hospitals,Pharma & Healthcare
+ASTERDM,Hospitals,Pharma & Healthcare
+VIJAYA,Hospitals,Pharma & Healthcare
+KIMS,Hospitals,Pharma & Healthcare
+HCG,Hospitals,Pharma & Healthcare
+KAYA,Hospitals,Pharma & Healthcare
+APOLLOHOSP,Hospitals,Pharma & Healthcare
+FORTIS,Hospitals,Pharma & Healthcare
+METROPOLIS,Hospitals,Pharma & Healthcare
+THYROCARE,Hospitals,Pharma & Healthcare
+RAINBOW,Hospitals,Pharma & Healthcare
+MAXHEALTH,Hospitals,Pharma & Healthcare
+AATMAJ,Hospitals,Pharma & Healthcare
+MEDANTA,Hospitals,Pharma & Healthcare
+VIMTALABS,Hospitals,Pharma & Healthcare
+MADHAVBAUG,Hospitals,Pharma & Healthcare
+GPTHEALTH,Hospitals,Pharma & Healthcare
+KOVAI,Hospitals,Pharma & Healthcare
+LOTUSEYE,Hospitals,Pharma & Healthcare
+JLHL,Hospitals,Pharma & Healthcare
+YATHARTH,Hospitals,Pharma & Healthcare
+AGARWALEYE,Hospitals,Pharma & Healthcare
+PARKHOSPS,Hospitals,Pharma & Healthcare
+GKSL,Hospitals,Pharma & Healthcare
+POLYMED,Medical Equipments,Pharma & Healthcare
+NURECA,Medical Equipments,Pharma & Healthcare
+LAXMIDENTL,Medical Equipments,Pharma & Healthcare
+LEMONTREE,Hotels & Restaurants,Hospitality
+ROHLTD,Hotels & Restaurants,Hospitality
+ITCHOTELS,Hotels & Restaurants,Hospitality
+EIHOTEL,Hotels & Restaurants,Hospitality
+KAMATHOTEL,Hotels & Restaurants,Hospitality
+COFFEEDAY,Hotels & Restaurants,Hospitality
+ITDC,Hotels & Restaurants,Hospitality
+APOLSINHOT,Hotels & Restaurants,Hospitality
+TAJGVK,Hotels & Restaurants,Hospitality
+SINCLAIR,Hotels & Restaurants,Hospitality
+HLVLTD,Hotels & Restaurants,Hospitality
+AHLEAST,Hotels & Restaurants,Hospitality
+CCHHL,Hotels & Restaurants,Hospitality
+CHALET,Hotels & Restaurants,Hospitality
+WESTLIFE,Hotels & Restaurants,Hospitality
+INDHOTEL,Hotels & Restaurants,Hospitality
+UFBL,Hotels & Restaurants,Hospitality
+PARKHOTELS,Hotels & Restaurants,Hospitality
+BYKE,Hotels & Restaurants,Hospitality
+ORIENTHOT,Hotels & Restaurants,Hospitality
+MHRIL,Hotels & Restaurants,Hospitality
+RBA,Hotels & Restaurants,Hospitality
+SAMHI,Hotels & Restaurants,Hospitality
+SPECIALITY,Hotels & Restaurants,Hospitality
+EIHAHOTELS,Hotels & Restaurants,Hospitality
+VENTIVE,Hotels & Restaurants,Hospitality
+RHL,Hotels & Restaurants,Hospitality
+BRIGHOTEL,Hotels & Restaurants,Hospitality
+TRAVELFOOD,Hotels & Restaurants,Hospitality
+THELEELA,Hotels & Restaurants,Hospitality
+ADVANIHOTR,Hotels & Restaurants,Hospitality
+ASIANHOTNR,Hotels & Restaurants,Hospitality
+IMAGICAA,Parks & Clubs,Hospitality
+WONDERLA,Parks & Clubs,Hospitality
+DELTACORP,Parks & Clubs,Hospitality
+BLS,Travel Services,Hospitality
+IRCTC,Travel Services,Hospitality
+THOMASCOOK,Travel Services,Hospitality
+EASEMYTRIP,Travel Services,Hospitality
+YATRA,Travel Services,Hospitality
+TBOTEK,Travel Services,Hospitality
+IXIGO,Travel Services,Hospitality
+ECOSMOBLTY,Travel Services,Hospitality
+BLSE,Travel Services,Hospitality
+JUSTDIAL,BPO/ITES,IT
+QUESS,BPO/ITES,IT
+VAKRANGEE,BPO/ITES,IT
+IRIS,BPO/ITES,IT
+FSL,BPO/ITES,IT
+NAUKRI,BPO/ITES,IT
+SIGMA,BPO/ITES,IT
+AFFLE,BPO/ITES,IT
+CMSINFO,BPO/ITES,IT
+ECLERX,BPO/ITES,IT
+HGS,BPO/ITES,IT
+ISFT,BPO/ITES,IT
+EMUDHRA,BPO/ITES,IT
+MATRIMONY,BPO/ITES,IT
+CAMS,BPO/ITES,IT
+CNL,BPO/ITES,IT
+ONEPOINT,BPO/ITES,IT
+WEWIN,BPO/ITES,IT
+INDIAMART,ECommerce,IT
+MSTCLTD,ECommerce,IT
+NYKAA,ECommerce,IT
+FIRSTCRY,ECommerce,IT
+SWIGGY,ECommerce,IT
+ETERNAL,ECommerce,IT
+APTECHT,Education,IT
+COMPUSOFT,Education,IT
+NIITLTD,Education,IT
+EXCELSOFT,Education,IT
+CCAVENUE,Fintech,IT
+MOS,Fintech,IT
+PAYTM,Fintech,IT
+POLICYBZR,Fintech,IT
+ZAGGLE,Fintech,IT
+MOBIKWIK,Fintech,IT
+DLINKINDIA,Networking,IT
+SMARTLINK,Networking,IT
+DCI,Networking,IT
+ORIENTTECH,Software,IT
+GENESYS,Software,IT
+EXPLEOSOL,Software,IT
+63MOONS,Software,IT
+INSPIRISYS,Software,IT
+DIGISPICE,Software,IT
+MINDTECK,Software,IT
+BCG,Software,IT
+AXISCADES,Software,IT
+RSYSTEMS,Software,IT
+NEWGEN,Software,IT
+CTE,Software,IT
+RATEGAIN,Software,IT
+DSSL,Software,IT
+SAHANA,Software,IT
+QUICKHEAL,Software,IT
+XELPMOC,Software,IT
+TERASOFT,Software,IT
+NAZARA,Software,IT
+INTELLECT,Software,IT
+COFORGE,Software,IT
+GSTL,Software,IT
+PROTEAN,Software,IT
+ACCELYA,Software,IT
+FIDEL,Software,IT
+SONATSOFTW,Software,IT
+ROUTE,Software,IT
+BSOFT,Software,IT
+CIGNITITEC,Software,IT
+PERSISTENT,Software,IT
+KELLTONTEC,Software,IT
+AURIONPRO,Software,IT
+ONWARDTEC,Software,IT
+SYSTANGO,Software,IT
+WIPRO,Software,IT
+HAPPSTMNDS,Software,IT
+MAPMYINDIA,Software,IT
+TRIGYN,Software,IT
+TANLA,Software,IT
+INTENTECH,Software,IT
+DELHIVERY,Courier,Logistics
+BLUEDART,Courier,Logistics
+VLEGOV,Courier,Logistics
+VRLLOG,Logistics,Logistics
+NAVKARCORP,Logistics,Logistics
+TARACHAND,Logistics,Logistics
+ACCURACY,Logistics,Logistics
+MAHESHWARI,Logistics,Logistics
+MAHLOG,Logistics,Logistics
+ATL,Logistics,Logistics
+OBCL,Logistics,Logistics
+AVG,Logistics,Logistics
+TCIEXP,Logistics,Logistics
+ALLCARGO,Logistics,Logistics
+NECCLTD,Logistics,Logistics
+TCI,Logistics,Logistics
+GATEWAY,Logistics,Logistics
+ASPINWALL,Logistics,Logistics
+SVLL,Logistics,Logistics
+CONCOR,Logistics,Logistics
+AEGISLOG,Logistics,Logistics
+WCIL,Logistics,Logistics
+RITCO,Logistics,Logistics
+JITFINFRA,Logistics,Logistics
+TVSSCS,Logistics,Logistics
+SNOWMAN,Logistics,Logistics
+PATINTLOG,Logistics,Logistics
+BLACKBUCK,Logistics,Logistics
+TIGERLOGS,Logistics,Logistics
+GLOTTIS,Logistics,Logistics
+OMFREIGHT,Logistics,Logistics
+SHADOWFAX,Logistics,Logistics
+GPPL,Port,Logistics
+ADANIPORTS,Port,Logistics
+JSWINFRA,Port,Logistics
+SCI,Shipping,Logistics
+DREDGECORP,Shipping,Logistics
+TRANSWORLD,Shipping,Logistics
+GESHIP,Shipping,Logistics
+SCILAL,Shipping,Logistics
+KMEW,Shipping,Logistics
+SEAMECLTD,Shipping,Logistics
+ESSARSHPNG,Shipping,Logistics
+SHREEJISPG,Shipping,Logistics
+VELS,Films & Ent,Media
+MUKTAARTS,Films & Ent,Media
+PFOCUS,Films & Ent,Media
+UFO,Films & Ent,Media
+SHEMAROO,Films & Ent,Media
+SAREGAMA,Films & Ent,Media
+BASILIC,Films & Ent,Media
+MMWL,Films & Ent,Media
+TIPSFILMS,Films & Ent,Media
+PVRINOX,Films & Ent,Media
+CINELINE,Films & Ent,Media
+BALAJITELE,Films & Ent,Media
+BAGFILMS,Films & Ent,Media
+TIPSMUSIC,Films & Ent,Media
+NDLVENTURE,Films & Ent,Media
+NAVNETEDUL,Print & Publish,Media
+HTMEDIA,Print & Publish,Media
+SANDESH,Print & Publish,Media
+REPRO,Print & Publish,Media
+JAGRAN,Print & Publish,Media
+SCHAND,Print & Publish,Media
+HMVL,Print & Publish,Media
+MPSLTD,Print & Publish,Media
+DBCORP,Print & Publish,Media
+FLAIR,Print & Publish,Media
+KOKUYOCMLN,Stationary,Media
+LINC,Stationary,Media
+DOMS,Stationary,Media
+NETWORK18,TV,Media
+TVTODAY,TV,Media
+ZEEL,TV,Media
+ZEEMEDIA,TV,Media
+NDTV,TV,Media
+DISHTV,TV,Media
+RAJTV,TV,Media
+BTML,TV,Media
+SUNTV,TV,Media
+DEN,TV,Media
+GTPL,TV,Media
+PHANTOMFX,TV,Media
+ENIL,TV,Media
+HATHWAY,TV,Media
+RADIOCITY,TV,Media
+TATASTEEL,Pipes & Tubes,Metals
+JSL,Pipes & Tubes,Metals
+APLAPOLLO,Pipes & Tubes,Metals
+SURYAROSNI,Pipes & Tubes,Metals
+RAMASTEEL,Pipes & Tubes,Metals
+HARIOMPIPE,Pipes & Tubes,Metals
+JTLIND,Pipes & Tubes,Metals
+HITECH,Pipes & Tubes,Metals
+MANINDS,Pipes & Tubes,Metals
+WELCORP,Pipes & Tubes,Metals
+VENUSPIPES,Pipes & Tubes,Metals
+JINDALSAW,Pipes & Tubes,Metals
+RATNAMANI,Pipes & Tubes,Metals
+GOODLUCK,Pipes & Tubes,Metals
+GANDHITUBE,Pipes & Tubes,Metals
+MAHSEAMLES,Pipes & Tubes,Metals
+ELECTCAST,Pipes & Tubes,Metals
+BMWVENTLTD,Pipes & Tubes,Metals
+SAMBHV,Pipes & Tubes,Metals
+HARDWYN,Aluminium,Metals
+MAANALU,Aluminium,Metals
+NATIONALUM,Aluminium,Metals
+MMP,Aluminium,Metals
+EUROBOND,Aluminium,Metals
+MANAKALUCO,Aluminium,Metals
+MAITHANALL,Iron & Steel - Ferro Manganese,Metals
+IMFA,Iron & Steel - Ferro Manganese,Metals
+SHYAMCENT,Iron & Steel - Ferro Manganese,Metals
+JAINAM,Iron & Steel - Ferro Manganese,Metals
+NATIONSTD,Iron & Steel - Ferrous,Metals
+SMLT,Iron & Steel - Ferrous,Metals
+JSWSTEEL,Iron & Steel - Products,Metals
+NSLNISP,Iron & Steel - Products,Metals
+MSUMI,Iron & Steel - Products,Metals
+PENIND,Iron & Steel - Products,Metals
+MANAKCOAT,Iron & Steel - Products,Metals
+USHAMART,Iron & Steel - Products,Metals
+JAYNECOIND,Iron & Steel - Products,Metals
+GPIL,Iron & Steel - Products,Metals
+SHANKARA,Iron & Steel - Products,Metals
+SUNFLAG,Iron & Steel - Products,Metals
+KRISHCA,Iron & Steel - Products,Metals
+SAIL,Iron & Steel - Products,Metals
+SHYAMMETL,Iron & Steel - Products,Metals
+ELECTHERM,Iron & Steel - Products,Metals
+PRAKASH,Iron & Steel - Products,Metals
+SARDAEN,Iron & Steel - Products,Metals
+RATNAVEER,Iron & Steel - Products,Metals
+DPWIRES,Iron & Steel - Products,Metals
+INCREDIBLE,Iron & Steel - Products,Metals
+MUKANDLTD,Iron & Steel - Products,Metals
+KSL,Iron & Steel - Products,Metals
+KAMDHENU,Iron & Steel - Products,Metals
+MSPL,Iron & Steel - Products,Metals
+BEDMUTHA,Iron & Steel - Products,Metals
+SWASTIK,Iron & Steel - Products,Metals
+KRITIKA,Iron & Steel - Products,Metals
+VSSL,Iron & Steel - Products,Metals
+MANAKSTEEL,Iron & Steel - Products,Metals
+VRAJ,Iron & Steel - Products,Metals
+SURANI,Iron & Steel - Products,Metals
+MIDHANI,Iron & Steel - Products,Metals
+TIIL,Iron & Steel - Products,Metals
+SHAHALLOYS,Iron & Steel - Products,Metals
+SURAJLTD,Iron & Steel - Products,Metals
+GALLANTT,Iron & Steel - Products,Metals
+MWL,Iron & Steel - Products,Metals
+MAHASTEEL,Iron & Steel - Products,Metals
+SHAH,Iron & Steel - Products,Metals
+RHETAN,Iron & Steel - Products,Metals
+LLOYDSME,Iron & Steel - Sponge/Pig,Metals
+JAIBALAJI,Iron & Steel - Sponge/Pig,Metals
+CMNL,Iron & Steel - Sponge/Pig,Metals
+JINDALSTEL,Iron & Steel - Sponge/Pig,Metals
+VASWANI,Iron & Steel - Sponge/Pig,Metals
+SALSTEEL,Iron & Steel - Sponge/Pig,Metals
+TATASTEELPP,Iron & Steel - Sponge/Pig,Metals
+STEELXIND,Iron & Steel - Sponge/Pig,Metals
+BHAGYANGR,Non Ferrous,Metals
+HINDZINC,Non Ferrous,Metals
+VEDL,Non Ferrous,Metals
+HINDALCO,Non Ferrous,Metals
+HINDCOPPER,Non Ferrous,Metals
+SBCL,Non Ferrous,Metals
+POCL,Non Ferrous,Metals
+SHERA,Non Ferrous,Metals
+CUBEXTUB,Non Ferrous,Metals
+ARFIN,Non Ferrous,Metals
+JAINREC,Non Ferrous,Metals
+SANDUMA,Mining,Mining
+MOIL,Mining,Mining
+NMDC,Mining,Mining
+ORISSAMINE,Mining,Mining
+ASHAPURMIN,Mining,Mining
+NLCINDIA,Mining,Mining
+GMDCLTD,Mining,Mining
+COALINDIA,Mining,Mining
+EIMCOELECO,Mining,Mining
+KIOCL,Mining,Mining
+RPEL,Mining,Mining
+20MICRONS,Mining,Mining
+RACE,Miscellaneous,Misc
+AARVI,Miscellaneous,Misc
+AGSTRA,Miscellaneous,Misc
+ARROWGREEN,Miscellaneous,Misc
+BAHETI,Miscellaneous,Misc
+CRAYONS,Miscellaneous,Misc
+DUGLOBAL,Miscellaneous,Misc
+FELIX,Miscellaneous,Misc
+INFOLLION,Miscellaneous,Misc
+KAMOPAINTS,Miscellaneous,Misc
+KAPSTON,Miscellaneous,Misc
+LATENTVIEW,Miscellaneous,Misc
+LLOYDS,Miscellaneous,Misc
+MITCON,Miscellaneous,Misc
+PRITI,Miscellaneous,Misc
+PROPEQUITY,Miscellaneous,Misc
+PTL,Miscellaneous,Misc
+SIS,Miscellaneous,Misc
+SPECTSTM,Miscellaneous,Misc
+TEAMLEASE,Miscellaneous,Misc
+TOUCHWOOD,Miscellaneous,Misc
+AWFIS,Miscellaneous,Misc
+INDGN,Miscellaneous,Misc
+KRYSTAL,Miscellaneous,Misc
+UDS,Miscellaneous,Misc
+UNIVPHOTO,Miscellaneous,Misc
+WABAG,Miscellaneous,Misc
+RKSAMY,Miscellaneous,Misc
+SAGILITY,Miscellaneous,Misc
+ODIGMA,Miscellaneous,Misc
+IGIL,Miscellaneous,Misc
+GMRAIRPORT,Miscellaneous,Misc
+BLUSPRING,Miscellaneous,Misc
+SMARTWORKS,Miscellaneous,Misc
+INDIQUBE,Miscellaneous,Misc
+EFCIL,Miscellaneous,Misc
+URBANCO,Miscellaneous,Misc
+WEWORK,Miscellaneous,Misc
+LENSKART,Miscellaneous,Misc
+AMAGI,Miscellaneous,Misc
+WSTCSTPAPR,Paper,Paper
+PDMJEPAPER,Paper,Paper
+TNPL,Paper,Paper
+EMAMIPAP,Paper,Paper
+GENUSPAPER,Paper,Paper
+SHREYANIND,Paper,Paper
+ANDHRAPAP,Paper,Paper
+RUCHIRA,Paper,Paper
+ORIENTPPR,Paper,Paper
+KUANTUM,Paper,Paper
+JKPAPER,Paper,Paper
+STARPAPER,Paper,Paper
+NRAIL,Paper,Paper
+PAKKA,Paper,Paper
+SESHAPAPER,Paper,Paper
+SATIA,Paper,Paper
+RAMANEWS,Paper,Paper
+BBTCL,Paper,Paper
+AVROIND,Products,Plastic
+RESPONIND,Products,Plastic
+PREMIERPOL,Products,Plastic
+EMMBI,Products,Plastic
+KINGFA,Products,Plastic
+TIMETECHNO,Products,Plastic
+SHAILY,Products,Plastic
+GRWRHITECH,Products,Plastic
+UFLEX,Products,Plastic
+TIRUPATI,Products,Plastic
+MOLDTKPAC,Products,Plastic
+ESTER,Products,Plastic
+EPL,Products,Plastic
+POLYPLEX,Products,Plastic
+TAINWALCHM,Products,Plastic
+JINDALPOLY,Products,Plastic
+NILKAMAL,Products,Plastic
+AMDIND,Products,Plastic
+COSMOFIRST,Products,Plastic
+PPL,Products,Plastic
+COOLCAPS,Products,Plastic
+JAICORPLTD,Products,Plastic
+HUHTAMAKI,Products,Plastic
+TARSONS,Products,Plastic
+SRIVASAVI,Products,Plastic
+KANPRPLA,Products,Plastic
+TPLPLASTEH,Products,Plastic
+PILITA,Products,Plastic
+NAHARPOLY,Products,Plastic
+JISLJALEQS,Products,Plastic
+KRITI,Products,Plastic
+XPROINDIA,Products,Plastic
+BALAJEE,Products,Plastic
+BEARDSELL,Products,Plastic
+RPPL,Products,Plastic
+COMSYN,Products,Plastic
+MAMATA,Products,Plastic
+ESFL,Products,Plastic
+HITECHCORP,Products,Plastic
+DDEVPLSTIK,Products,Plastic
+ADANIENSOL,Power,Power
+ADANIGREEN,Power,Power
+ADANIPOWER,Power,Power
+BAJEL,Power,Power
+BFUTILITIE,Power,Power
+CESC,Power,Power
+DPSCLTD,Power,Power
+GIPCL,Power,Power
+GMRP&UI,Power,Power
+GREENPOWER,Power,Power
+GVKPIL,Power,Power
+HBLENGINE,Power,Power
+IEX,Power,Power
+INDOWIND,Power,Power
+INOXGREEN,Power,Power
+INOXWIND,Power,Power
+JPPOWER,Power,Power
+NAVA,Power,Power
+NHPC,Power,Power
+NTPC,Power,Power
+ORIANA,Power,Power
+POWERGRID,Power,Power
+PTC,Power,Power
+RELINFRA,Power,Power
+RPOWER,Power,Power
+RTNINDIA,Power,Power
+RTNPOWER,Power,Power
+SJVN,Power,Power
+TORNTPOWER,Power,Power
+URJA,Power,Power
+WAAREERTL,Power,Power
+KPEL,Power,Power
+PRABHA,Power,Power
+NTPCGREEN,Power,Power
+RELTD,Power,Power
+ABB,Solar,Power
+ADANIENT,Solar,Power
+ADANIGREEN,Solar,Power
+ASAHIINDIA,Solar,Power
+BORORENEW,Solar,Power
+EXIDEIND,Solar,Power
+GENSOL,Solar,Power
+JSWENERGY,Solar,Power
+KPIGREEN,Solar,Power
+NHPC,Solar,Power
+NLCINDIA,Solar,Power
+NTPC,Solar,Power
+PFC,Solar,Power
+PREMIERENE,Solar,Power
+SHILCTECH,Solar,Power
+SIEMENS,Solar,Power
+SOLEX,Solar,Power
+SUNDRMFAST,Solar,Power
+SURANASOL,Solar,Power
+SWELECTES,Solar,Power
+SWSOLAR,Solar,Power
+TATAPOWER,Solar,Power
+THERMAX,Solar,Power
+WAAREERTL,Solar,Power
+WEBELSOLAR,Solar,Power
+ACMESOLAR,Solar,Power
+WAAREEENER,Solar,Power
+VIKRAMSOLR,Solar,Power
+IRCON,Railway,Railway
+RVNL,Railway,Railway
+IRFC,Railway,Railway
+RITES,Railway,Railway
+RAILTEL,Railway,Railway
+JWL,Railway,Railway
+TEXRAIL,Railway,Railway
+TITAGARH,Railway,Railway
+HBLENGINE,Railway,Railway
+KERNEX,Railway,Railway
+A2ZINFRA,Infra - Engineering - Construction,Realty/Infra
+ATLANTAA,Infra - Engineering - Construction,Realty/Infra
+BRNL,Infra - Engineering - Construction,Realty/Infra
+TARMAT,Infra - Engineering - Construction,Realty/Infra
+BGRENERGY,Infra - Engineering - Construction,Realty/Infra
+OMINFRAL,Infra - Engineering - Construction,Realty/Infra
+NIRAJ,Infra - Engineering - Construction,Realty/Infra
+GAYAPROJ,Infra - Engineering - Construction,Realty/Infra
+MEP,Infra - Engineering - Construction,Realty/Infra
+GPTINFRA,Infra - Engineering - Construction,Realty/Infra
+SIMPLEXINF,Infra - Engineering - Construction,Realty/Infra
+UNIVASTU,Infra - Engineering - Construction,Realty/Infra
+RKEC,Infra - Engineering - Construction,Realty/Infra
+VINDHYATEL,Infra - Engineering - Construction,Realty/Infra
+POWERMECH,Infra - Engineering - Construction,Realty/Infra
+INDIANHUME,Infra - Engineering - Construction,Realty/Infra
+GRINFRA,Infra - Engineering - Construction,Realty/Infra
+KNRCON,Infra - Engineering - Construction,Realty/Infra
+RAMKY,Infra - Engineering - Construction,Realty/Infra
+CEMPRO,Infra - Engineering - Construction,Realty/Infra
+LIKHITHA,Infra - Engineering - Construction,Realty/Infra
+GENCON,Infra - Engineering - Construction,Realty/Infra
+SEPC,Infra - Engineering - Construction,Realty/Infra
+IRB,Infra - Engineering - Construction,Realty/Infra
+HCC,Infra - Engineering - Construction,Realty/Infra
+MBLINFRA,Infra - Engineering - Construction,Realty/Infra
+TECHNOE,Infra - Engineering - Construction,Realty/Infra
+MANINFRA,Infra - Engineering - Construction,Realty/Infra
+DBL,Infra - Engineering - Construction,Realty/Infra
+VPRPL,Infra - Engineering - Construction,Realty/Infra
+ASHOKA,Infra - Engineering - Construction,Realty/Infra
+USK,Infra - Engineering - Construction,Realty/Infra
+PATELENG,Infra - Engineering - Construction,Realty/Infra
+ISGEC,Infra - Engineering - Construction,Realty/Infra
+LT,Infra - Engineering - Construction,Realty/Infra
+PNCINFRA,Infra - Engineering - Construction,Realty/Infra
+VASCONEQ,Infra - Engineering - Construction,Realty/Infra
+GMRAIRPORT,Infra - Engineering - Construction,Realty/Infra
+JKIL,Infra - Engineering - Construction,Realty/Infra
+RIIL,Infra - Engineering - Construction,Realty/Infra
+JYOTISTRUC,Infra - Transmission Towers / Eqip,Realty/Infra
+KEC,Infra - Transmission Towers / Eqip,Realty/Infra
+VIVIANA,Infra - Transmission Towers / Eqip,Realty/Infra
+KPIL,Infra - Transmission Towers / Eqip,Realty/Infra
+HEMIPROP,Realty,Realty/Infra
+GODREJPROP,Realty,Realty/Infra
+HUBTOWN,Realty,Realty/Infra
+GANESHHOU,Realty,Realty/Infra
+TARC,Realty,Realty/Infra
+DLF,Realty,Realty/Infra
+BLAL,Realty,Realty/Infra
+ARIHANTSUP,Realty,Realty/Infra
+PENINLAND,Realty,Realty/Infra
+ANANTRAJ,Realty,Realty/Infra
+OBEROIRLTY,Realty,Realty/Infra
+GEECEE,Realty,Realty/Infra
+SOBHA,Realty,Realty/Infra
+NILAINFRA,Realty,Realty/Infra
+PSPPROJECT,Realty,Realty/Infra
+AJMERA,Realty,Realty/Infra
+LODHA,Realty,Realty/Infra
+RUSTOMJEE,Realty,Realty/Infra
+WELENT,Realty,Realty/Infra
+ELDEHSG,Realty,Realty/Infra
+PROZONER,Realty,Realty/Infra
+ARVSMART,Realty,Realty/Infra
+TREL,Realty,Realty/Infra
+CHAVDA,Realty,Realty/Infra
+TEXINFRA,Realty,Realty/Infra
+SIGNATURE,Realty,Realty/Infra
+EMBDL,Realty,Realty/Infra
+DBREALTY,Realty,Realty/Infra
+PRESTIGE,Realty,Realty/Infra
+MAHLIFE,Realty,Realty/Infra
+NBCC,Realty,Realty/Infra
+BRIGADE,Realty,Realty/Infra
+EMAMIREAL,Realty,Realty/Infra
+KOLTEPATIL,Realty,Realty/Infra
+ATALREAL,Realty,Realty/Infra
+SBGLP,Realty,Realty/Infra
+BLKASHYAP,Realty,Realty/Infra
+MAXESTATES,Realty,Realty/Infra
+OMAXE,Realty,Realty/Infra
+MARATHON,Realty,Realty/Infra
+SUNTECK,Realty,Realty/Infra
+MIRZAINT,Footwear,Retailing
+LIBERTSHOE,Footwear,Retailing
+SUPERHOUSE,Footwear,Retailing
+CAMPUS,Footwear,Retailing
+RELAXO,Footwear,Retailing
+BATAINDIA,Footwear,Retailing
+METROBRAND,Footwear,Retailing
+ETHOSLTD,Retailing,Retailing
+EMIL,Retailing,Retailing
+V2RETAIL,Retailing,Retailing
+VAIBHAVGBL,Retailing,Retailing
+SHOPERSTOP,Retailing,Retailing
+ABFRL,Retailing,Retailing
+GOCOLORS,Retailing,Retailing
+FLFL,Retailing,Retailing
+DMART,Retailing,Retailing
+VMART,Retailing,Retailing
+TRENT,Retailing,Retailing
+KHADIM,Retailing,Retailing
+SPENCERS,Retailing,Retailing
+ARVINDFASN,Retailing,Retailing
+BCONCEPTS,Retailing,Retailing
+OSIAHYPER,Retailing,Retailing
+REDTAPE,Retailing,Retailing
+KALAMANDIR,Retailing,Retailing
+DIGIDRIVE,Retailing,Retailing
+STYLEBAAZA,Retailing,Retailing
+ARCHIES,Retailing,Retailing
+ABREL,Retailing,Retailing
+AVL,Retailing,Retailing
+VMM,Retailing,Retailing
+ABLBL,Retailing,Retailing
+PATELRMART,Retailing,Retailing
+BUILDPRO,Retailing,Retailing
+MAZDOCK,Defence - Ship Building,Ship Building
+COCHINSHIP,Defence - Ship Building,Ship Building
+TRANSWORLD,Defence - Ship Building,Ship Building
+SCI,Defence - Ship Building,Ship Building
+GRSE,Defence - Ship Building,Ship Building
+ITI,Equipment,Telecom
+HFCL,Equipment,Telecom
+GTLINFRA,Equipment,Telecom
+BBOX,Equipment,Telecom
+FROG,Equipment,Telecom
+SUYOG,Equipment,Telecom
+STLNETWORK,Equipment,Telecom
+PACEDIGITK,Equipment,Telecom
+BHARTIARTL,Service Provider,Telecom
+TATACOMM,Service Provider,Telecom
+INDUSTOWER,Service Provider,Telecom
+IDEA,Service Provider,Telecom
+TTML,Service Provider,Telecom
+RAILTEL,Service Provider,Telecom
+MTNL,Service Provider,Telecom
+ONMOBILE,Service Provider,Telecom
+GTL,Service Provider,Telecom
+BHARTIHEXA,Service Provider,Telecom
+MMTC,Trading,Trading
+GOYALALUM,Trading,Trading
+MANAKSIA,Trading,Trading
+OPTIEMUS,Trading,Trading
+SYNOPTICS,Trading,Trading
+UMAEXPORTS,Trading,Trading
+HEXATRADEX,Trading,Trading
+SREEL,Trading,Trading
+VINYLINDIA,Trading,Trading
+RAJMET,Trading,Trading
+SIGIND,Trading,Trading
+KNAGRI,Trading,Trading
+TEMBO,Trading,Trading
+REDINGTON,Trading,Trading
+JMA,Trading,Trading
+OSWALAGRO,Trading,Trading
+KOTHARIPRO,Trading,Trading
+SHIVAUM,Trading,Trading
+DENTALKART,Trading,Trading
+QMSMEDI,Trading,Trading
+NRL,Trading,Trading
+SIL,Trading,Trading
+ADANIENT,Trading,Trading
+RACE,Trading,Trading
+LANDMARK,Trading,Trading
+SAKUMA,Trading,Trading
+STCINDIA,Trading,Trading
+IMPAL,Trading,Trading
+SVPGLOB,Trading,Trading
+EQUIPPP,Trading,Trading
+RACE,Trading,Trading
+ANMOL,Trading,Trading
+CELLO,Trading,Trading
+HONASA,Trading,Trading
+REMUS,Trading,Trading
+UNIENTER,Trading,Trading
+JSLL,Trading,Trading
+RPTECH,Trading,Trading
+SSDL,Trading,Trading
+ENTERO,Trading,Trading
+GRAVITA,Waste Management & Recycling,Waste Management & Recycling
+GANECOS,Waste Management & Recycling,Waste Management & Recycling
+AWHCL,Waste Management & Recycling,Waste Management & Recycling
+POCL,Waste Management & Recycling,Waste Management & Recycling
+ECORECO,Waste Management & Recycling,Waste Management & Recycling
+NILE,Waste Management & Recycling,Waste Management & Recycling
+GEMENVIRO,Waste Management & Recycling,Waste Management & Recycling
+BAHETI,Waste Management & Recycling,Waste Management & Recycling
+ORGANICREC,Waste Management & Recycling,Waste Management & Recycling
+URBAN,Waste Management & Recycling,Waste Management & Recycling
+SIYARAM,Waste Management & Recycling,Waste Management & Recycling
+JASH,Water Management & Treatment,Water Management & Treatment
+WABAG,Water Management & Treatment,Water Management & Treatment
+VPRPL,Water Management & Treatment,Water Management & Treatment
+TGL,Water Management & Treatment,Water Management & Treatment
+THERMAX,Water Management & Treatment,Water Management & Treatment
+IONEXCHANG,Water Management & Treatment,Water Management & Treatment
+FELIX,Water Management & Treatment,Water Management & Treatment
+EMSLIMITED,Water Management & Treatment,Water Management & Treatment
+CEWATER,Water Management & Treatment,Water Management & Treatment
+DENTA,Water Management & Treatment,Water Management & Treatment
+EIEL,Water Management & Treatment,Water Management & Treatment
+ANANTRAJ,IT - Datacenter,IT - Datacenter
+GULFOILLUB,IT - Datacenter,IT - Datacenter
+TECHNOE,IT - Datacenter,IT - Datacenter
+NETWEB,IT - Datacenter,IT - Datacenter
+AURIONPRO,IT - Datacenter,IT - Datacenter
+BBOX,IT - Datacenter,IT - Datacenter
+DLINKINDIA,IT - Datacenter,IT - Datacenter
+ADSL,IT - Datacenter,IT - Datacenter
+AVADHSUGAR,Sugar,Agriculture
+BAJAJHIND,Sugar,Agriculture
+BALRAMCHIN,Sugar,Agriculture
+BANARISUG,Sugar,Agriculture
+DALMIASUG,Sugar,Agriculture
+DBOL,Sugar,Agriculture
+DCMSRIND,Sugar,Agriculture
+DHAMPURSUG,Sugar,Agriculture
+DOLLEX,Sugar,Agriculture
+DWARKESH,Sugar,Agriculture
+EIDPARRY,Sugar,Agriculture
+GODAVARIB,Sugar,Agriculture
+KCPSUGIND,Sugar,Agriculture
+KMSUGAR,Sugar,Agriculture
+KOTARISUG,Sugar,Agriculture
+MAGADSUGAR,Sugar,Agriculture
+MAWANASUG,Sugar,Agriculture
+PONNIERODE,Sugar,Agriculture
+RAJSREESUG,Sugar,Agriculture
+RANASUG,Sugar,Agriculture
+RENUKA,Sugar,Agriculture
+SAKHTISUG,Sugar,Agriculture
+TRIVENI,Sugar,Agriculture
+UGARSUGAR,Sugar,Agriculture
+UTTAMSUGAR,Sugar,Agriculture
+VISHWARAJ,Sugar,Agriculture
+ZUARIIND,Sugar,Agriculture
+PRAJIND,Sugar,Agriculture
+INDIAGLYCO,Sugar,Agriculture
+TRUALT,Sugar,Agriculture
+SONACOMS,Auto Ancillary,Auto
+UCAL,Auto Ancillary,Auto
+SUNDRMFAST,Auto Ancillary,Auto
+SSWL,Auto Ancillary,Auto
+SHARDAMOTR,Auto Ancillary,Auto
+PPAP,Auto Ancillary,Auto
+FIEMIND,Auto Ancillary,Auto
+LGBBROSLTD,Auto Ancillary,Auto
+RML,Auto Ancillary,Auto
+TALBROAUTO,Auto Ancillary,Auto
+RICOAUTO,Auto Ancillary,Auto
+BHARATGEAR,Auto Ancillary,Auto
+SHRIPISTON,Auto Ancillary,Auto
+ASKAUTOLTD,Auto Ancillary,Auto
+NDRAUTO,Auto Ancillary,Auto
+RACLGEAR,Auto Ancillary,Auto
+SUNCLAY,Auto Ancillary,Auto
+PRITIKA,Auto Ancillary,Auto
+CARRARO,Auto Ancillary,Auto
+BHARATSE,Auto Ancillary,Auto
+KROSS,Auto Ancillary,Auto
+ZFSTEERING,Auto Ancillary,Auto
+IGARASHI,Auto Ancillary,Auto
+CRAFTSMAN,Auto Ancillary,Auto
+SJS,Auto Ancillary,Auto
+KINETICENG,Auto Ancillary,Auto
+ASLIND,Auto Ancillary,Auto
+SHANTIGEAR,Auto Ancillary,Auto
+BELRISE,Auto Ancillary,Auto
+ROLEXRINGS,Bearings,Auto
+SKFINIDA,Bearings,Auto
+MENONBE,Bearings,Auto
+NIBL,Bearings,Auto
+NRBBEARING,Bearings,Auto
+SCHAEFFLER,Bearings,Auto
+SKP,Bearings,Auto
+TIMKEN,Bearings,Auto
+LANDMARK,Dealers & Distributors,Auto
+CARTRADE,Dealers & Distributors,Auto
+OLECTRA,EV Buses,Auto
+JBMA,EV Buses,Auto
+ATHERENERG,EV Buses,Auto
+STERTOOLS,Fasteners,Auto
+CASTROLIND,Lubricants,Auto
+GULFPETRO,Lubricants,Auto
+SOTL,Lubricants,Auto
+GULFOILLUB,Lubricants,Auto
+VEEDOL,Lubricants,Auto
+GANDHAR,Lubricants,Auto
+PANAMAPET,Lubricants,Auto
+MARUTI,Passenger Cars,Auto
+M&M,Passenger Cars,Auto
+HYUNDAI,Passenger Cars,Auto
+ESCORTS,Tractors,Auto
+VSTTILLERS,Tractors,Auto
+HMT,Tractors,Auto
+INDOFARM,Tractors,Auto
+JKIPL,Tractors,Auto
+SMLMAH,Trucks / LCV,Auto
+TMPV,Trucks / LCV,Auto
+ASHOKLEY,Trucks / LCV,Auto
+FORCEMOT,Trucks / LCV,Auto
+JKTYRE,Tyres & Allied,Auto
+APOLLOTYRE,Tyres & Allied,Auto
+CEATLTD,Tyres & Allied,Auto
+MRF,Tyres & Allied,Auto
+BALKRISIND,Tyres & Allied,Auto
+TVSSRICHAK,Tyres & Allied,Auto
+TOLINS,Tyres & Allied,Auto
+ACE,Eng - Ind Equip,Capital Goods
+EKC,Eng - Ind Equip,Capital Goods
+ELECON,Eng - Ind Equip,Capital Goods
+AEROFLEX,Eng - Ind Equip,Capital Goods
+LLOYDSENGG,Eng - Ind Equip,Capital Goods
+INOXINDIA,Eng - Ind Equip,Capital Goods
+WALCHANNAG,Eng - Ind Equip,Capital Goods
+BALUFORGE,Eng - Ind Equip,Capital Goods
+DEEDEV,Eng - Ind Equip,Capital Goods
+JNKINDIA,Eng - Ind Equip,Capital Goods
+AZAD,Eng - Ind Equip,Capital Goods
+JYOTICNC,Eng - Ind Equip,Capital Goods
+GALAPREC,Eng - Ind Equip,Capital Goods
+RVTH,Eng - Ind Equip,Capital Goods
+AJAXENGG,Eng - Ind Equip,Capital Goods
+BAJAJINDEF,Eng - Ind Equip,Capital Goods
+RAJOOENG,Eng - Ind Equip,Capital Goods
+MBEL,Eng - Ind Equip,Capital Goods
+FABTECH,Eng - Ind Equip,Capital Goods
+AEQUS,Eng - Ind Equip,Capital Goods
+RMDRIP,Eng - Ind Equip,Capital Goods
+FLUOROCHEM,Chemicals,Chemicals
+DCW,Chemicals,Chemicals
+ANURAS,Chemicals,Chemicals
+GHCL,Chemicals,Chemicals
+PLASTIBLEN,Chemicals,Chemicals
+VINATIORGA,Chemicals,Chemicals
+MANALIPETC,Chemicals,Chemicals
+ROSSARI,Chemicals,Chemicals
+CLEAN,Chemicals,Chemicals
+TATVA,Chemicals,Chemicals
+MANORG,Chemicals,Chemicals
+BALAMINES,Chemicals,Chemicals
+FINEORG,Chemicals,Chemicals
+INDOAMIN,Chemicals,Chemicals
+AARTIIND,Chemicals,Chemicals
+ATUL,Chemicals,Chemicals
+CAMLINFINE,Chemicals,Chemicals
+SRF,Chemicals,Chemicals
+CHEMFAB,Chemicals,Chemicals
+PIDILITIND,Chemicals,Chemicals
+AUROIMPEX,Chemicals,Chemicals
+DEEPAKNTR,Chemicals,Chemicals
+PREMEXPLN,Chemicals,Chemicals
+ALKYLAMINE,Chemicals,Chemicals
+NAVINFLUOR,Chemicals,Chemicals
+JOCIL,Chemicals,Chemicals
+ACI,Chemicals,Chemicals
+SIGACHI,Chemicals,Chemicals
+DVL,Chemicals,Chemicals
+FCL,Chemicals,Chemicals
+SUDARCOLOR,Chemicals,Chemicals
+NEOGEN,Chemicals,Chemicals
+HPAL,Chemicals,Chemicals
+NOCIL,Chemicals,Chemicals
+ANDHRAPET,Chemicals,Chemicals
+AMNPLST,Chemicals,Chemicals
+YASHO,Chemicals,Chemicals
+DIAMINESQ,Chemicals,Chemicals
+TANFACIND,Chemicals,Chemicals
+VIKASECO,Chemicals,Chemicals
+VITAL,Chemicals,Chemicals
+INFINIUM,Chemicals,Chemicals
+PLATIND,Chemicals,Chemicals
+JGCHEM,Chemicals,Chemicals
+SADHNANIQ,Chemicals,Chemicals
+OCCLLTD,Chemicals,Chemicals
+LORDSCHLO,Chemicals,Chemicals
+TINNARUBR,Chemicals,Chemicals
+PRIMO,Chemicals,Chemicals
+AEGISVOPAK,Chemicals,Chemicals
+FISCHER,Chemicals,Chemicals
+GEMAROMA,Chemicals,Chemicals
+CHEMBONDCH,Chemicals,Chemicals
+DYCL,Cable,Electricals
+PARACABLES,Cable,Electricals
+BIRLACABLE,Cable,Electricals
+STLTECH,Cable,Electricals
+UNIVCABLES,Cable,Electricals
+FINCABLES,Cable,Electricals
+POLYCAB,Cable,Electricals
+KEI,Cable,Electricals
+PRECWIRE,Cable,Electricals
+VMARCIND,Cable,Electricals
+PLAZACABLE,Cable,Electricals
+AKSHOPTFBR,Cable,Electricals
+CORDSCABLE,Cable,Electricals
+VINDHYATEL,Cable,Electricals
+RRKABEL,Cable,Electricals
+RISHABH,Cable,Electricals
+RAMRAT,Cable,Electricals
+BANSALWIRE,Cable,Electricals
+BHARATWIRE,Cable,Electricals
+GEEKAYWIRE,Cable,Electricals
+QUADFUTURE,Cable,Electricals
+ADVAIT,Cable,Electricals
+NORTHARC,NBFC,Finance
+MANBA,NBFC,Finance
+UYFINCORP,NBFC,Finance
+MANCREDIT,NBFC,Finance
+MASTERTR,NBFC,Finance
+THEINVEST,NBFC,Finance
+AFIL,NBFC,Finance
+VHL,NBFC,Finance
+PROTEAN,NBFC,Finance
+FEDFINA,NBFC,Finance
+MUTHOOTMF,NBFC,Finance
+CIFL,NBFC,Finance
+HDBFS,NBFC,Finance
+LAXMIINDIA,NBFC,Finance
+SGFIN,NBFC,Finance
+TATACAP,NBFC,Finance
+AYE,NBFC,Finance
+360ONE,Others,Finance
+AEROENTER,Others,Finance
+ANANDRATHI,Others,Finance
+DELPHIFX,Others,Finance
+KFINTECH,Others,Finance
+MFSL,Others,Finance
+PRUDENT,Others,Finance
+SBFC,Others,Finance
+NSDL,Others,Finance
+CRISIL,Ratings,Finance
+ICRA,Ratings,Finance
+CARERATING,Ratings,Finance
+SANSTAR,Consumer Food,FMCG
+SARVESHWAR,Consumer Food,FMCG
+WATERBASE,Consumer Food,FMCG
+GANESHCP,Consumer Food,FMCG
+MOREPENLAB,Drugs,Pharma & Healthcare
+ADVENZYMES,Drugs,Pharma & Healthcare
+TORNTPHARM,Drugs,Pharma & Healthcare
+ABBOTINDIA,Drugs,Pharma & Healthcare
+ALKEM,Drugs,Pharma & Healthcare
+MEDPLUS,Drugs,Pharma & Healthcare
+ALBERTDAVD,Drugs,Pharma & Healthcare
+BAFNAPH,Drugs,Pharma & Healthcare
+ERIS,Drugs,Pharma & Healthcare
+BIOCON,Drugs,Pharma & Healthcare
+WINDLAS,Drugs,Pharma & Healthcare
+AARTIDRUGS,Drugs,Pharma & Healthcare
+LYKALABS,Drugs,Pharma & Healthcare
+KOPRAN,Drugs,Pharma & Healthcare
+CIPLA,Drugs,Pharma & Healthcare
+ALEMBICLTD,Drugs,Pharma & Healthcare
+DIVISLAB,Drugs,Pharma & Healthcare
+RPGLIFE,Drugs,Pharma & Healthcare
+NGLFINE,Drugs,Pharma & Healthcare
+GRANULES,Drugs,Pharma & Healthcare
+PGHL,Drugs,Pharma & Healthcare
+LUPIN,Drugs,Pharma & Healthcare
+UNICHEMLAB,Drugs,Pharma & Healthcare
+BALAXI,Drugs,Pharma & Healthcare
+BROOKS,Drugs,Pharma & Healthcare
+HIKAL,Drugs,Pharma & Healthcare
+AJANTPHARM,Drugs,Pharma & Healthcare
+LAURUSLABS,Drugs,Pharma & Healthcare
+NEULANDLAB,Drugs,Pharma & Healthcare
+DRREDDY,Drugs,Pharma & Healthcare
+ORCHPHARMA,Drugs,Pharma & Healthcare
+ZIMLAB,Drugs,Pharma & Healthcare
+ALPA,Drugs,Pharma & Healthcare
+PFIZER,Drugs,Pharma & Healthcare
+ZYDUSLIFE,Drugs,Pharma & Healthcare
+SAKAR,Drugs,Pharma & Healthcare
+GUFICBIO,Drugs,Pharma & Healthcare
+NECLIFE,Drugs,Pharma & Healthcare
+LINCOLN,Drugs,Pharma & Healthcare
+AARTIPHARM,Drugs,Pharma & Healthcare
+GLAXO,Drugs,Pharma & Healthcare
+HESTERBIO,Drugs,Pharma & Healthcare
+PANACEABIO,Drugs,Pharma & Healthcare
+BAJAJHCARE,Drugs,Pharma & Healthcare
+SMSPHARMA,Drugs,Pharma & Healthcare
+BALPHARMA,Drugs,Pharma & Healthcare
+SYNCOMF,Drugs,Pharma & Healthcare
+IOLCP,Drugs,Pharma & Healthcare
+MEDICAMEQ,Drugs,Pharma & Healthcare
+KREBSBIO,Drugs,Pharma & Healthcare
+AKUMS,Drugs,Pharma & Healthcare
+INNOVACAP,Drugs,Pharma & Healthcare
+SANOFICONR,Drugs,Pharma & Healthcare
+EMCURE,Drugs,Pharma & Healthcare
+BLUEJET,Drugs,Pharma & Healthcare
+BETA,Drugs,Pharma & Healthcare
+BIOFILCHEM,Drugs,Pharma & Healthcare
+MANGALAM,Drugs,Pharma & Healthcare
+WANBURY,Drugs,Pharma & Healthcare
+SURAKSHA,Drugs,Pharma & Healthcare
+SAILIFE,Drugs,Pharma & Healthcare
+SENORES,Drugs,Pharma & Healthcare
+ANUPHR,Drugs,Pharma & Healthcare
+ALIVUS,Drugs,Pharma & Healthcare
+ONESOURCE,Drugs,Pharma & Healthcare
+NATCAPSUQ,Drugs,Pharma & Healthcare
+GUJTHEM,Drugs,Pharma & Healthcare
+ACUTAAS,Drugs,Pharma & Healthcare
+ANTHEM,Drugs,Pharma & Healthcare
+AHCL,Drugs,Pharma & Healthcare
+AMANTA,Drugs,Pharma & Healthcare
+RUBICON,Drugs,Pharma & Healthcare
+CORONA,Drugs,Pharma & Healthcare
+SUDEEPHRM,Drugs,Pharma & Healthcare
+CYIENT,Software,IT
+MASTEK,Software,IT
+PALREDTEC,Software,IT
+TATATECH,Software,IT
+XTGLOBAL,Software,IT
+HCLTECH,Software,IT
+TRACXN,Software,IT
+AURUM,Software,IT
+INFY,Software,IT
+SASKEN,Software,IT
+TAKE,Software,IT
+ZENSARTECH,Software,IT
+TECHM,Software,IT
+DRCSYSTEMS,Software,IT
+DEVIT,Software,IT
+VIRINCHI,Software,IT
+RAMCOSYS,Software,IT
+CYBERTECH,Software,IT
+MPHASIS,Software,IT
+SUBEXLTD,Software,IT
+ALLDIGI,Software,IT
+KPITTECH,Software,IT
+TATAELXSI,Software,IT
+LTIM,Software,IT
+XCHANGING,Software,IT
+SAKSOFT,Software,IT
+DATAMATICS,Software,IT
+KSOLVES,Software,IT
+SECURKLOUD,Software,IT
+NUCLEUS,Software,IT
+3IINFOLTD,Software,IT
+ADSL,Software,IT
+TCS,Software,IT
+NIITMTS,Software,IT
+UNIECOM,Software,IT
+IZMO,Software,IT
+ALLETEC,Software,IT
+AIRAN,Software,IT
+LTTS,Software,IT
+RPSGVENT,Software,IT
+GSS,Software,IT
+SOFTTECH,Software,IT
+INFOBEAN,Software,IT
+RSSOFTWARE,Software,IT
+INNOVANA,Software,IT
+IKS,Software,IT
+ASMS,Software,IT
+MOSCHIP,Software,IT
+MCLOUD,Software,IT
+ORCHASP,Software,IT
+FCSSOFT,Software,IT
+HEXT,Software,IT
+DIGITIDE,Software,IT
+DEVX,Software,IT
+FRACTAL,Software,IT
+ELECTCAST,Iron & Steel - Products,Metals
+SCODATUBES,Iron & Steel - Products,Metals
+SGMART,Iron & Steel - Products,Metals
+VMSTMT,Iron & Steel - Products,Metals
+ALLTIME,Products,Plastic
+EPACKPEB,Products,Plastic
+PRINCEPIPE,Pipes,Plastic
+PPL,Pipes,Plastic
+APOLLOPIPE,Pipes,Plastic
+ASTRAL,Pipes,Plastic
+SUPREMEIND,Pipes,Plastic
+TEXMOPIPES,Pipes,Plastic
+FINPIPE,Pipes,Plastic
+DREAMFOLKS,Infra - Engineering - Construction,Realty/Infra
+SRM,Infra - Engineering - Construction,Realty/Infra
+PVP,Infra - Engineering - Construction,Realty/Infra
+CEIGALL,Infra - Engineering - Construction,Realty/Infra
+AVPINFRA,Infra - Engineering - Construction,Realty/Infra
+SADBHAV,Infra - Engineering - Construction,Realty/Infra
+INTERARCH,Infra - Engineering - Construction,Realty/Infra
+REPL,Infra - Engineering - Construction,Realty/Infra
+GARUDA,Infra - Engineering - Construction,Realty/Infra
+AFCONS,Infra - Engineering - Construction,Realty/Infra
+ABINFRA,Infra - Engineering - Construction,Realty/Infra
+SPMLINFRA,Infra - Engineering - Construction,Realty/Infra
+NAVKARURB,Infra - Engineering - Construction,Realty/Infra
+SUPREME,Infra - Engineering - Construction,Realty/Infra
+GLOBECIVIL,Infra - Engineering - Construction,Realty/Infra
+LOTUSDEV,Infra - Engineering - Construction,Realty/Infra
+HILINFRA,Infra - Engineering - Construction,Realty/Infra
+VIKRAN,Infra - Engineering - Construction,Realty/Infra
+GVPIL,Infra - Engineering - Construction,Realty/Infra
+CCCL,Infra - Engineering - Construction,Realty/Infra
+GKENERGY,Infra - Engineering - Construction,Realty/Infra
+SOLARWORLD,Infra - Engineering - Construction,Realty/Infra
+CAPACITE,Realty,Realty/Infra
+ASHIANA,Realty,Realty/Infra
+SHRIRAMPPS,Realty,Realty/Infra
+PURVA,Realty,Realty/Infra
+BIGBLOC,Realty,Realty/Infra
+RPPINFRA,Realty,Realty/Infra
+SURAJEST,Realty,Realty/Infra
+PARSVNATH,Realty,Realty/Infra
+AHLUCONT,Realty,Realty/Infra
+PHOENIXLTD,Realty,Realty/Infra
+AGIIL,Realty,Realty/Infra
+ARKADE,Realty,Realty/Infra
+LANCORHOL,Realty,Realty/Infra
+KALPATARU,Realty,Realty/Infra
+RAYMONDREL,Realty,Realty/Infra
+RAYMOND,Realty,Realty/Infra
+VINCOFE,Trading,Trading
+SRD,Trading,Trading
+LLOYDSENT,Trading,Trading
+EBGNG,Trading,Trading
+CPPLUS,Trading,Trading
+SIYSIL,Textile,Textile
+RAYMOND,Textile,Textile
+MANOMAY,Textile,Textile
+MARALOVER,Textile,Textile
+SALONA,Textile,Textile
+GINNIFILA,Textile,Textile
+DCM,Textile,Textile
+NAHARINDUS,Textile,Textile
+AMBIKCO,Textile,Textile
+GHCLTEXTIL,Textile,Textile
+PIONEEREMB,Textile,Textile
+NITINSPIN,Textile,Textile
+SHIVATEX,Textile,Textile
+TRIDENT,Textile,Textile
+NAHARSPING,Textile,Textile
+PASHUPATI,Textile,Textile
+BASML,Textile,Textile
+PRECOT,Textile,Textile
+LAMBODHARA,Textile,Textile
+FILATEX,Textile,Textile
+RELCHEMQ,Textile,Textile
+DAMODARIND,Textile,Textile
+SUTLEJTEX,Textile,Textile
+VARDHACRLC,Textile,Textile
+SARLAPOLY,Textile,Textile
+BANSWRAS,Textile,Textile
+INDORAMA,Textile,Textile
+PASUPTAC,Textile,Textile
+INDIANCARD,Textile,Textile
+DONEAR,Textile,Textile
+MONTECARLO,Textile,Textile
+KITEX,Textile,Textile
+LAL,Textile,Textile
+ESSENTIA,Textile,Textile
+RSWM,Textile,Textile
+SPORTKING,Textile,Textile
+FAZE3Q,Textile,Textile
+ALOKINDS,Textile,Textile
+AKSHAR,Textile,Textile
+KPRMILL,Textile,Textile
+VTL,Textile,Textile
+JINDWORLD,Textile,Textile
+NDL,Textile,Textile
+GOKEX,Textile,Textile
+ZODIACLOTH,Textile,Textile
+DCMNVL,Textile,Textile
+ARVIND,Textile,Textile
+RUBYMILLS,Textile,Textile
+BOMDYEING,Textile,Textile
+LUXIND,Textile,Textile
+VIPCLOTHNG,Textile,Textile
+PGIL,Textile,Textile
+ORBTEXP,Textile,Textile
+WEIZMANIND,Textile,Textile
+MAYURUNIQ,Textile,Textile
+CENTENKA,Textile,Textile
+CANTABIL,Textile,Textile
+ICIL,Textile,Textile
+DOLLAR,Textile,Textile
+KKCL,Textile,Textile
+ASHIMASYN,Textile,Textile
+RUPA,Textile,Textile
+PAGEIND,Textile,Textile
+SBC,Textile,Textile
+AYMSYNTEX,Textile,Textile
+INDTERRAIN,Textile,Textile
+AXITA,Textile,Textile
+CHEVIOT,Textile,Textile
+LOVABLE,Textile,Textile
+IRISDOREME,Textile,Textile
+SWANCORP,Textile,Textile
+LAGNAM,Textile,Textile
+SANGAMIND,Textile,Textile
+HIMATSEIDE,Textile,Textile
+WELSPUNLIV,Textile,Textile
+GARFIBRES,Textile,Textile
+MANYAVAR,Textile,Textile
+PDSL,Textile,Textile
+SPAL,Textile,Textile
+MHLXMIRU,Textile,Textile
+SWARAJ,Textile,Textile
+SPLIL,Textile,Textile
+MUFTI,Textile,Textile
+BSL,Textile,Textile
+SANATHAN,Textile,Textile
+RAYMONDLSL,Textile,Textile
+SOMATEX,Textile,Textile
+TTL,Textile,Textile
+GANECOS,Textile,Textile
+LMW,Textile,Textile
+THOMASCOTT,Textile,Textile
+BORANA,Textile,Textile
+BELLACASA,Textile,Textile
+RNBDENIMS,Textile,Textile

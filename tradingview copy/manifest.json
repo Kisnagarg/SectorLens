@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Pro Watchlist Companion",
+  "version": "1.0.0",
+  "description": "Advanced watchlist manager that works alongside TradingView",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.tradingview.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

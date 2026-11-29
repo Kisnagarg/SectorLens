@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "SectorLens",
+  "version": "2.0.0",
+  "description": "Displays stock Sector & Subsector info on TradingView. Includes a full watchlist with tabs, sections, notes & import/export.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.tradingview.com/*",
+    "https://in.tradingview.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.tradingview.com/*",
+        "https://in.tradingview.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "nse_sector_subsector.csv",
+        "nseSymbols.json"
+      ],
+      "matches": [
+        "https://www.tradingview.com/*",
+        "https://in.tradingview.com/*"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "SectorLens",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
